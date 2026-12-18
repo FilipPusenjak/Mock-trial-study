@@ -380,16 +380,25 @@ td:first-child{font-weight:600}
 .fb b{display:block;margin-bottom:4px}
 .big{font-family:"Barlow Condensed",Inter,sans-serif;font-size:clamp(56px,10vw,96px);line-height:1;color:var(--acct)}
 .miss{padding:10px 0;border-top:1px solid var(--line)}
+.dqk{font-size:14px;font-weight:600;color:var(--acct);margin:0 0 6px}
+.qfix{font-size:15px;color:var(--mute);margin:-4px 0 12px}
+.qlab{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+.qtype{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font:inherit;font-size:16px;color:inherit;resize:vertical}
+.mine{border-left:4px solid var(--line);padding:4px 0 4px 12px;margin:4px 0 12px;white-space:pre-wrap}
+.must{margin:6px 0 8px}
+.must span{display:inline-block;margin:0 6px 6px 0;padding:2px 9px;border-radius:6px;border:1px solid var(--line);font-size:14px}
+.honest{font-weight:600;margin:16px 0 0}
 </style>
 <section data-tab="quiz" class="band" hidden>
   <div class="wrap qz">
     <h2>Quiz</h2>
-    <p><span id="qn"></span> questions on facts, cross traps and the rules. Options shuffle every time. Your best full-quiz score is saved in this browser.</p>
+    <p><span id="qn"></span> questions on facts, cross traps, the rules and your whole direct. Multiple-choice options shuffle every time. For direct questions, say your answer out loud or type it, check it against the model answer, then mark yourself honestly. <b>Your direct</b> runs all of them in order. Your best full-quiz score is saved in this browser.</p>
     <div class="qtop" id="qcats">
       <button data-c="all" aria-pressed="true">All</button>
       <button data-c="facts" aria-pressed="false">Facts &amp; dates</button>
       <button data-c="cross" aria-pressed="false">Cross &amp; strategy</button>
       <button data-c="rules" aria-pressed="false">Rules &amp; law</button>
+      <button data-c="direct" aria-pressed="false">Your direct</button>
     </div>
     <div id="qz"></div>
   </div>
@@ -724,12 +733,18 @@ $('#themes').innerHTML=T.map(t=>`<details class="th"><summary><h3>${t.t}</h3><p>
 $('#wt').innerHTML=W.map(w=>`<tr>${w.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
 
 /* quiz */
-let Q={cat:'all',order:[],i:0,score:0,missed:[],done:false,cur:null};
+const ALL=QZ.concat(D.map(d=>({c:'direct',d})));
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const catName={facts:'Facts & dates',cross:'Cross & strategy',rules:'Rules & law',direct:'Your direct'};
+let Q={cat:'all',order:[],i:0,score:0,missed:[],cur:null};
 function qstart(cat,subset){
-  const pool=subset||QZ.map((_,i)=>i).filter(i=>cat==='all'||QZ[i].c===cat);
-  Q={cat,order:shuffle(pool),i:0,score:0,missed:[],done:false,cur:null,retry:!!subset};
+  const pool=subset||ALL.map((_,i)=>i).filter(i=>cat==='all'||ALL[i].c===cat);
+  Q={cat,order:cat==='direct'?pool.slice():shuffle(pool),i:0,score:0,missed:[],cur:null,retry:!!subset};
   qrender();
 }
+const missHTML=i=>{const it=ALL[i];return it.c==='direct'
+  ?`<div class="miss"><p style="font-weight:600;margin:0 0 4px">Direct #${it.d.n}: ${it.d.q}</p><p class="say">${it.d.a}</p>${it.d.keys?`<p class="must">${it.d.keys.map(k=>`<span>${k}</span>`).join('')}</p>`:''}<p class="cite">Source: your affidavit ${it.d.cite}</p></div>`
+  :`<div class="miss"><p style="font-weight:600;margin:0 0 4px">${it.q}</p><p style="margin:0 0 4px">Answer: <b>${it.o[0]}</b></p><p class="cite">${it.e} ${it.s}</p></div>`};
 function qrender(){
   const box=$('#qz');
   if(Q.i>=Q.order.length){
@@ -738,39 +753,59 @@ function qrender(){
     if(Q.cat==='all'&&!Q.retry){if(!S.best||pct>S.best){S.best=pct;save()}best=`<p class="mute">Best full-quiz score in this browser: ${S.best}%</p>`}
     box.innerHTML=`<div class="big">${Q.score}/${n}</div><p style="font-size:20px;font-weight:600">${pct}% ${pct>=90?'— ready for the stand.':pct>=70?'— close. Drill the misses.':'— keep studying the Direct and Cross tabs.'}</p>${best}
     <div class="drow">${Q.missed.length?`<button class="pri" id="qretry">Retry the ${Q.missed.length} I missed</button>`:''}<button id="qagain">Start over</button></div>
-    ${Q.missed.length?`<h3 style="margin-top:28px">Review your misses</h3>${Q.missed.map(i=>`<div class="miss"><p style="font-weight:600;margin:0 0 4px">${QZ[i].q}</p><p style="margin:0 0 4px">Answer: <b>${QZ[i].o[0]}</b></p><p class="cite">${QZ[i].e} ${QZ[i].s}</p></div>`).join('')}`:''}`;
+    ${Q.missed.length?`<h3 style="margin-top:28px">Review your misses</h3>${Q.missed.map(missHTML).join('')}`:''}`;
     const r=$('#qretry');if(r)r.addEventListener('click',()=>qstart(Q.cat,Q.missed.slice()));
     $('#qagain').addEventListener('click',()=>qstart(Q.cat));
     return;
   }
-  const idx=Q.order[Q.i],it=QZ[idx];
+  const idx=Q.order[Q.i],it=ALL[idx];
+  const head=`<div class="qmeta"><span>Question ${Q.i+1} of ${Q.order.length}</span><span>${catName[it.c]} · Score ${Q.score}</span></div>
+  <div class="bar"><i style="width:${Q.i/Q.order.length*100}%"></i></div>`;
+  if(it.c==='direct'){
+    const d=it.d;Q.cur={idx,done:false};
+    box.innerHTML=head+`<p class="dqk">Direct #${d.n}</p><p class="qprompt">${d.q}</p>${d.fix?`<p class="qfix">Suggested rewording: ${d.fix}</p>`:''}
+    <label for="qtyped" class="qlab">Say it out loud, or type it here (optional)</label>
+    <textarea id="qtyped" class="qtype" rows="3"></textarea>
+    <div class="drow" id="qcrow"><button class="pri" id="qcheck">Check my answer</button></div>
+    <div id="qfb" aria-live="polite"></div>`;
+    return;
+  }
   Q.cur={idx,opts:shuffle(it.o.map((t,k)=>({t,k}))),done:false};
-  const catName={facts:'Facts & dates',cross:'Cross & strategy',rules:'Rules & law'}[it.c];
-  box.innerHTML=`<div class="qmeta"><span>Question ${Q.i+1} of ${Q.order.length}</span><span>${catName} · Score ${Q.score}</span></div>
-  <div class="bar"><i style="width:${Q.i/Q.order.length*100}%"></i></div>
-  <p class="qprompt">${it.q}</p>
+  box.innerHTML=head+`<p class="qprompt">${it.q}</p>
   <div id="qopts">${Q.cur.opts.map((o,j)=>`<button class="opt" data-j="${j}">${o.t}</button>`).join('')}</div>
   <div id="qfb" aria-live="polite"></div>`;
 }
 $('#qz').addEventListener('click',ev=>{
+  const id=ev.target.id;
+  if(id==='qcheck'&&Q.cur&&!Q.cur.done){
+    Q.cur.done=true;const d=ALL[Q.cur.idx].d,ta=$('#qtyped'),t=ta.value.trim();
+    ta.disabled=true;$('#qcrow').remove();
+    $('#qfb').innerHTML=`${t?`<p class="cite" style="margin-top:12px">Your answer</p><p class="mine">${esc(t)}</p>`:''}<p class="say">${d.a}</p>${d.keys?`<p class="cite">Must hit</p><p class="must">${d.keys.map(k=>`<span>${k}</span>`).join('')}</p>`:''}<p class="cite">Source: your affidavit ${d.cite}</p>${d.flag!=='ok'&&d.note?`<p class="tip">${d.note}</p>`:''}
+    <p class="honest">${d.keys?'Did you hit every must-hit fact?':'Did you get it right?'}</p><div class="drow"><button class="pri" id="qgot">Got it</button><button id="qmiss">Missed it</button></div>`;
+    $('#qgot').focus();return;
+  }
+  if((id==='qgot'||id==='qmiss')&&Q.cur&&Q.cur.done){
+    if(id==='qgot')Q.score++;else Q.missed.push(Q.cur.idx);
+    Q.cur=null;Q.i++;qrender();$('#qz').scrollIntoView({block:'nearest'});return;
+  }
   const b=ev.target.closest('.opt');
   if(b&&Q.cur&&!Q.cur.done){
-    Q.cur.done=true;const it=QZ[Q.cur.idx],pick=Q.cur.opts[+b.dataset.j],ok=pick.k===0;
+    Q.cur.done=true;const it=ALL[Q.cur.idx],pick=Q.cur.opts[+b.dataset.j],ok=pick.k===0;
     if(ok)Q.score++;else Q.missed.push(Q.cur.idx);
     $('#qopts').querySelectorAll('.opt').forEach((x,j)=>{if(Q.cur.opts[j].k===0)x.classList.add('right');x.disabled=true});
     if(!ok)b.classList.add('wrong');
     $('#qfb').innerHTML=`<div class="fb"><b>${ok?'Correct.':'Not quite. Answer: '+it.o[0]}</b>${it.e?`<span>${it.e}</span> `:''}<span class="cite">Source: ${it.s}</span></div><button class="pri" id="qnext">${Q.i+1<Q.order.length?'Next question':'See my score'}</button>`;
     $('#qnext').focus();return;
   }
-  if(ev.target.id==='qnext'){Q.i++;qrender();$('#qz').scrollIntoView({block:'nearest'})}
+  if(id==='qnext'){Q.i++;qrender();$('#qz').scrollIntoView({block:'nearest'})}
 });
 $('#qcats').addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   $('#qcats').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   qstart(b.dataset.c);
 });
-const qc={all:QZ.length};QZ.forEach(x=>qc[x.c]=(qc[x.c]||0)+1);
-$('#qn').textContent=QZ.length;
+const qc={all:ALL.length};ALL.forEach(x=>qc[x.c]=(qc[x.c]||0)+1);
+$('#qn').textContent=ALL.length;
 $('#qcats').querySelectorAll('button').forEach(b=>b.textContent+=` (${qc[b.dataset.c]})`);
 qstart('all');
 
