@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marley Miser study guide</title>
+<meta name="claude:search" content="An interactive mock trial witness study guide for the role of Marley Miser, the 78-year-old homeowner and defendant in a construction-accident case. It has 43 direct-examination questions with model answers, a list of affidavit lines to keep off direct, cross-examination drills, a redirect kit, a timeline, a rules cheat sheet and a scored multiple-choice quiz. It looks like a construction-safety field manual, with a hazard-stripe header and a labelled ladder diagram. Also known as witness prep, mock trial prep or affidavit flashcards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#151617,#eceef0);--mute:light-dark(#575e66,#a3aab2);--line:light-dark(#e1e3e6,#2c2f34);--panel:light-dark(#f3f4f5,#1c1e22);--acc:#ff5a00;--acct:light-dark(#c2410c,#ff8a4c);--warn:#f5b400;--bad:light-dark(#c81e1e,#ff6b6b);--good:light-dark(#22609f,#86b8ee);--band:#1b1e22}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+p{margin:0 0 .8em}.mute{color:var(--mute)}.cite{font-size:13px;color:var(--mute);margin:0}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:8px 14px;cursor:pointer;font-weight:500}
+button.pri{background:var(--acc);border-color:var(--acc);color:#141414;font-weight:600}
+a{color:var(--acct)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header.band{background:var(--band);color:#f2f3f4;padding-bottom:clamp(20px,3vw,40px)}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;max-width:1240px;margin:0 auto}
+@media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kick{color:#ff8a4c;font-weight:600;margin-bottom:10px}
+header h1{font-size:clamp(38px,5.4vw,52px);color:#fff}
+.lede{color:#c8cdd3;font-size:17px;max-width:46ch}
+.role{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.role span{background:#2a2e34;border-radius:8px;padding:6px 10px;font-size:14px;color:#e6e8ea}
+.fig{background:#efe9df;border-radius:14px;padding:6px;margin:0}
+.fig svg{display:block;width:100%;height:auto}
+.hz{height:12px;background:repeating-linear-gradient(-45deg,var(--acc) 0 14px,#16181b 14px 28px)}
+</style>
+<header class="band">
+  <div class="hero">
+    <div>
+      <p class="kick">Witness prep · Stone v. Miser</p>
+      <h1>Marley Miser study guide</h1>
+      <p class="lede">NYSBA High School Mock Trial 2023. You play Marley Miser, the 78-year-old homeowner being sued after a worker on your renovation was shocked when your old ladder slid into a live wire. Deliver your direct cleanly, then hold your ground on cross.</p>
+      <div class="role"><span>Your side: defense</span><span>You’re the defendant</span><span>Claim: Labor Law §200(1)</span><span>Your defense: contributory negligence</span></div>
+    </div>
+    <figure class="fig" aria-label="Diagram of the accident: Miser's old 12-foot aluminum ladder with no rubber feet slid backward on a wet vinyl floor and its top fell against a live 220-volt dryer line.">
+      <svg viewBox="0 0 640 430" role="img">
+        <defs>
+          <linearGradient id="gw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fb6e3"/><stop offset="1" stop-color="#3f86c4"/></linearGradient>
+          <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9bb0c2"/><stop offset="1" stop-color="#6f8aa3"/></linearGradient>
+          <linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4e8ec"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+        </defs>
+        <rect x="0" y="0" width="640" height="336" fill="#ebe5da"/>
+        <rect x="0" y="0" width="640" height="14" fill="#d8d0c2"/>
+        <rect x="48" y="62" width="132" height="150" fill="url(#gs)"/>
+        <path d="M48 62h132v150H48z" fill="none" stroke="#a89c88" stroke-width="6" stroke-dasharray="10 6"/>
+        <g stroke="#e9f2fa" stroke-width="2" stroke-linecap="round" opacity=".9">
+          <path d="M70 80l-10 22M100 76l-10 22M130 84l-10 22M160 78l-10 22M80 128l-10 22M115 122l-10 22M150 130l-10 22M88 170l-10 22M126 166l-10 22M164 172l-10 22"/>
+        </g>
+        <path d="M116 212c2 30-6 70 4 110" fill="none" stroke="#5c9fd6" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+        <rect x="520" y="14" width="120" height="322" fill="#d6cfc2"/>
+        <rect x="520" y="14" width="10" height="322" fill="#c4bcad"/>
+        <rect x="530" y="118" width="16" height="96" fill="#b48a5a"/>
+        <path d="M530 118h110v8H530zM530 206h110v8H530z" fill="#a37a4c"/>
+        <rect x="0" y="336" width="640" height="94" fill="#bfb6a6"/>
+        <g fill="#b2a998"><rect x="0" y="336" width="80" height="94"/><rect x="160" y="336" width="80" height="94"/><rect x="320" y="336" width="80" height="94"/><rect x="480" y="336" width="80" height="94"/></g>
+        <rect x="0" y="336" width="640" height="3" fill="#8f8676"/>
+        <ellipse cx="300" cy="350" rx="190" ry="13" fill="url(#gw)" opacity=".75"/>
+        <ellipse cx="270" cy="348" rx="90" ry="4" fill="#d8ecfa" opacity=".7"/>
+        <g transform="translate(442 338) rotate(-70.6)" opacity=".28" stroke="#4c5560" stroke-width="5" stroke-dasharray="8 6" fill="none">
+          <path d="M0 0H262M0 -22H262"/>
+        </g>
+        <g transform="translate(330 340) rotate(-44.4)">
+          <path d="M0 0H262M0 -22H262" stroke="#7c8792" stroke-width="9" stroke-linecap="round"/>
+          <path d="M0 0H262M0 -22H262" stroke="url(#gl)" stroke-width="6" stroke-linecap="round"/>
+          <g stroke="#8d97a1" stroke-width="5"><path d="M24 0v-22M54 0v-22M84 0v-22M114 0v-22M144 0v-22M174 0v-22M204 0v-22M234 0v-22"/></g>
+          <rect x="-10" y="-30" width="14" height="38" rx="3" fill="none" stroke="#c81e1e" stroke-width="2.5" stroke-dasharray="4 3"/>
+        </g>
+        <path d="M432 322h-70" stroke="#1b1e22" stroke-width="3" fill="none"/>
+        <path d="M362 322l12 -7v14z" fill="#1b1e22"/>
+        <path d="M530 150c-14 4-22 12-30 24" stroke="#2f2f2f" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M501 172l-7 9M498 170l-10 5M503 175l-2 11" stroke="#d17a35" stroke-width="3" stroke-linecap="round"/>
+        <path d="M512 150l8-16 3 14 14-8-8 14 16 2-15 6 9 12-14-5-2 15-6-13-11 9 3-14-14-1 13-7z" fill="#ffc400" stroke="#ff5a00" stroke-width="2"/>
+        <g font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#1b1e22">
+          <path d="M338 56L506 158" stroke="#1b1e22" stroke-width="1.5"/><circle cx="506" cy="158" r="4" fill="#ff5a00"/>
+          <text x="228" y="44">Live 220-volt line</text><text x="228" y="62">to the dryer</text>
+          <path d="M366 234L412 238" stroke="#1b1e22" stroke-width="1.5"/><circle cx="412" cy="238" r="4" fill="#ff5a00"/>
+          <text x="206" y="222">Your old 12-ft</text><text x="206" y="240">aluminum ladder</text>
+          <path d="M392 398L332 346" stroke="#1b1e22" stroke-width="1.5"/><circle cx="332" cy="346" r="4" fill="#ff5a00"/>
+          <text x="398" y="404">No rubber feet</text>
+          <text x="384" y="312" font-size="15">Base slid back</text>
+          <text x="40" y="392">Wet vinyl floor</text>
+          <text x="40" y="240">Rain through</text><text x="40" y="258">window openings</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</header>
+<div class="hz" aria-hidden="true"></div>
+
+<style>
+nav.tabs{display:flex;gap:2px;padding:0 max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto}
+nav.tabs a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 14px;color:var(--mute);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
+@media(min-width:900px){nav.tabs{position:sticky;top:0;z-index:5}}
+</style>
+<nav class="tabs" aria-label="Study guide sections">
+  <a href="#overview">Overview</a><a href="#timeline">Timeline</a><a href="#direct" id="navdirect">Direct</a><a href="#cross">Cross prep</a><a href="#rules">Rules &amp; law</a><a href="#quiz">Quiz</a><a href="#drill">Drill</a>
+</nav>
+
+<main>
+<style>
+.ovg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.box{background:var(--panel);border-radius:14px;padding:20px}
+.box h3{font-size:26px}
+.beats{list-style:none;padding:0;margin:0}
+.beats li{padding:10px 0;border-top:1px solid var(--line)}
+.beats li:first-child{border-top:0}
+.beats b{display:block;font-size:17px}
+.dark{background:var(--band);color:#eef0f2}
+.dark .cite{color:#aab1b9}
+.fl{display:grid;grid-template-columns:5.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin:8px 0}
+.fl i{display:block;height:14px;border-radius:99px}
+.fl b{text-align:right}
+.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:12px}
+.kn div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kn strong{display:block;font-family:"Barlow Condensed",Inter,sans-serif;font-size:26px;line-height:1.1;color:var(--acct)}
+.kn span{font-size:15px}
+.src{font-size:14px;color:var(--mute);margin-top:20px;max-width:80ch}
+</style>
+<section data-tab="overview" class="band">
+  <div class="wrap">
+    <div class="ovg">
+      <div class="box">
+        <h3>What the judge decides</h3>
+        <p>Whether you, the homeowner, are liable to Stone under <b>Labor Law §200(1)</b>, which requires a worksite to give workers “reasonable and adequate protection.” The trial covers liability only, so no damages figures.</p>
+        <p>Stone can win two ways. Either you had <b>authority to supervise or control</b> how the work was done, or you <b>created a dangerous condition or knew about it</b> and didn’t fix it (Ortega v. Puccia).</p>
+        <p>Your shield: <b>Nirvana is a contributory-negligence state.</b> If the judge finds any carelessness by Stone helped cause the accident, Stone recovers nothing. It’s the only affirmative defense in your Answer.</p>
+        <p>Acme settled before trial. <b>Never mention it</b>, and watch your ¶11, which comes close (“With Acme now out of the case”).</p>
+        <p class="cite">Case Summary; Complaint; Miser Answer; Labor Law §200(1); Stipulation 7 (NYSBA packet)</p>
+      </div>
+      <div class="box">
+        <h3>Your story in three beats</h3>
+        <ol class="beats">
+          <li><b>I was the homeowner, not the boss.</b>I hired Acme. Reese was the site supervisor. I offered suggestions, and supplying ladders was never my job. <span class="cite">¶¶3–4, 6</span></li>
+          <li><b>Stone was in no shape to work.</b>At the bar 7–10 p.m. with what looked like rum and cola; a stumble. At 7:30 a.m., bloodshot eyes and a slow, unsteady walk. <span class="cite">¶¶5, 9</span></li>
+          <li><b>I didn’t hand Stone a hazard.</b>The ladder was junk I was throwing out; I said “Whatever” without looking. I’m pretty sure I’d turned off the 220 breaker. <span class="cite">¶¶6–8</span></li>
+        </ol>
+      </div>
+      <div class="box dark">
+        <h3>Their story</h3>
+        <p>You ran the site whenever Reese left: you watched the workers, gave them “suggestions,” helped lay the floors and kept an eye on the work for Reese. You left a metal ladder with no rubber feet in a work area, knew about exposed live wiring behind the drywall and never warned anyone, and let rain soak a vinyl floor you knew gets slippery. Your drinking story rests on a three-hour look at a dark drink, plus rumors.</p>
+        <p class="cite">Complaint; Stone aff. ¶¶13, 16, 22; Dakota aff. ¶9; Reese aff. ¶13; Andersen aff. ¶¶10–11; your ¶¶4–9</p>
+      </div>
+      <div class="box">
+        <h3>Your direct at a glance</h3>
+        <div id="flags"></div>
+        <p class="mute" style="margin-top:10px">Ready = safe ground. Watch = works, but it opens a door on cross or may draw an objection. Leave out = lines in your affidavit to keep off direct entirely.</p>
+        <p><a href="#direct" id="gowatch">See the Watch questions</a></p>
+      </div>
+      <div class="box">
+        <h3>Playing Marley</h3>
+        <p>Seventy-eight, a lifetime in construction and inspection, thrifty to the bone, and sure you know better than “these youngsters.” That’s a fun character, and judges reward it.</p>
+        <p>But your affidavit calls people “worthless,” “incompetent,” “a hack” and “scoundrels.” Every insult helps the plaintiff call you biased. Keep the gruffness in your tone, not your words, and let your regret show: <q>I’m still kicking myself for not speaking up.</q></p>
+        <p class="cite">Your ¶¶1–2, 4–6, 10–11</p>
+      </div>
+    </div>
+    <h2 style="margin-top:36px">Know these cold</h2>
+    <div class="kn" id="kn"></div>
+    <p class="src">Your affidavit is cited as ¶. Other witnesses, exhibits, rules and cases come from the public NYSBA 2023 Mock Trial case packet (edited Feb 15, 2023). Check their paragraph numbers against your team’s copy before relying on them in a round.</p>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;max-width:900px}
+.tl .era{font-family:"Barlow Condensed",Inter,sans-serif;font-size:26px;font-weight:700;padding:22px 0 6px}
+.tl li.ev{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+.tl time{font-weight:600;color:var(--mute)}
+.tl li.hot time{color:var(--acct)}
+.tl li.hot p{font-weight:600}
+.tl p{margin:0}
+@media(max-width:520px){.tl li.ev{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section data-tab="timeline" class="band" hidden>
+  <div class="wrap">
+    <h2>Timeline</h2>
+    <p class="mute">Orange rows are the ones the plaintiff will build their cross around.</p>
+    <ul class="tl" id="tl"></ul>
+  </div>
+</section>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+.ctl input[type=search]{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--bg);width:min(100%,300px)}
+.ctl select{min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--bg)}
+.ctl label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+.dsec{font-size:26px;margin:28px 0 12px;padding-top:8px;border-top:2px solid var(--line)}
+.dsec:first-child{margin-top:0}
+.dq{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.dq header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start}
+.num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;font-size:30px;line-height:1;color:var(--acct);min-width:1.6em}
+.q{margin:0;font-weight:600;font-size:17px;padding-top:3px}
+.chip{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.chip.ok{background:light-dark(#e2edf9,#1c2f46);color:var(--good)}
+.chip.caution{background:var(--warn);color:#161616}
+.chip.fix{background:var(--bad);color:light-dark(#fff,#1a0b0b)}
+.say{background:var(--panel);border-radius:10px;padding:12px 14px;margin:12px 0 8px}
+.say::before{content:"Say: ";font-weight:700;color:var(--acct)}
+.aff{border-left:4px solid var(--line);padding:4px 0 4px 12px;margin:12px 0 8px;font-style:italic}
+.keys{margin:0 0 6px}
+.keys span{display:inline-block;margin:0 6px 6px 0;padding:2px 9px;border-radius:6px;border:1px solid var(--line);font-size:14px}
+.note{border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px;background:light-dark(#fff5dc,#2a2414)}
+.dq.fix .note{background:light-dark(#fdeaea,#2d1818)}
+.dq.ok .note{background:var(--panel)}
+.note p:last-child{margin:0}
+.fixl{margin-top:8px}
+.dq footer{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mk.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.reveal{margin-top:12px}
+#dcount{font-weight:600}
+.outs .dq{border-style:dashed}
+</style>
+<section data-tab="direct" class="band" hidden>
+  <div class="wrap" style="max-width:900px">
+    <h2>Direct examination: <span class="dn"></span> questions</h2>
+    <p>Your attorney calls you for the defense. These questions are a starting draft written from your affidavit, in the order a defense attorney would likely take them; your team’s attorneys should rework them in their own words. Each card gives the answer in your voice, the facts you must hit, and a coach note wherever a question opens a door. Turn on practice mode to hide the answers and test yourself.</p>
+    <div class="ctl">
+      <input type="search" id="ds" placeholder="Search questions and answers" aria-label="Search questions and answers">
+      <select id="df" aria-label="Filter questions">
+        <option value="all">All questions</option>
+        <option value="caution">Watch</option>
+        <option value="ok">Ready</option>
+        <option value="work">Marked: needs work</option>
+      </select>
+      <label><input type="checkbox" id="dh"> Practice mode (hide answers)</label>
+      <button id="dcopy">Copy the questions</button>
+    </div>
+    <p id="dcount" aria-live="polite"></p>
+    <div id="dl"></div>
+    <div class="outs">
+      <h2 style="margin-top:40px">Leave these out of direct</h2>
+      <p>Lines in your affidavit that would draw an objection, open a door, or make you look biased if your own attorney asked about them. If one comes up on cross, answer briefly and truthfully.</p>
+      <div id="dx"></div>
+    </div>
+    <textarea id="dcopyfb" rows="8" style="width:100%;margin-top:12px;font-size:14px" hidden aria-label="Questions to copy"></textarea>
+  </div>
+</section>
+
+<style>
+.anchor{background:var(--band);color:#f1f2f3;border-radius:14px;padding:20px;margin:16px 0 28px}
+.anchor h3{color:#fff}
+.anchor ul{margin:0;padding-left:1.2em}
+.anchor li{margin:6px 0}
+.anchor q{font-weight:600;color:#ffb27f}
+details.th{border-top:2px solid var(--line)}
+details.th>summary{cursor:pointer;padding:16px 0;list-style:none}
+details.th>summary::-webkit-details-marker{display:none}
+details.th>summary h3{font-size:28px;margin:0;display:flex;gap:10px;align-items:baseline}
+details.th>summary h3::after{content:"+";color:var(--acct);margin-left:auto}
+details.th[open]>summary h3::after{content:"–"}
+details.th>summary p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.cq{padding:12px 0;border-top:1px dashed var(--line)}
+.cqq{font-weight:600;margin:0 0 8px}
+.cqq::before{content:"They ask: ";color:var(--acct)}
+details.ca>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:15px;font-weight:500}
+.tip{font-size:15px;background:light-dark(#fff5dc,#2a2414);border-radius:10px;padding:10px 14px;margin:6px 0 0}
+.never{columns:2 300px;padding-left:1.2em}
+.never li{break-inside:avoid;margin-bottom:8px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute)}
+td:first-child{font-weight:600}
+</style>
+<section data-tab="cross" class="band" hidden>
+  <div class="wrap" style="max-width:960px">
+    <h2>Cross-examination: what they’ll throw at you</h2>
+    <p>Stone’s attorney gets to lead you, and they’ll use your own affidavit as the script. Open a theme, read the question, answer it out loud, then check the best answer.</p>
+    <div class="anchor">
+      <h3>How to survive cross</h3>
+      <ul>
+        <li>Answer the question asked. A short “yes” to something in your affidavit is stronger than an argument.</li>
+        <li>Admit what’s in your affidavit, even the ugly parts: the wires, “Whatever,” keeping an eye on the work. Denying it gets you impeached (Rule 11(d); Rule 306).</li>
+        <li>Your own words are fair game. Anything you said to Stone, Reese, Harris or Andersen can be used against you as a party admission (Rule 402).</li>
+        <li>Never invent a fact to escape a trap: no locked panel, no warning sign, no mopped floor (Rule 702).</li>
+        <li>Pause one beat before every answer. On “Objection!”, stop talking (Tournament Rule 2).</li>
+        <li>Fall back on your anchor lines: <q>I was the homeowner. Reese was the supervisor.</q> <q>I said “Whatever” without looking.</q> <q>I’m pretty sure, but not certain, I turned off that breaker.</q> <q>I can only tell you what I saw.</q></li>
+      </ul>
+    </div>
+    <div id="themes"></div>
+    <h2 style="margin-top:40px">Redirect: the repair kit</h2>
+    <p>Your attorney gets <b>up to three</b> redirect questions, only on topics cross raised (Rule 308). Pick the ones that match the damage.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>If cross hit…</th><th>Your attorney asks</th><th>You answer</th><th>Source</th></tr></thead><tbody id="rdt"></tbody></table></div>
+    <h2 style="margin-top:40px">Never say on the stand</h2>
+    <ul class="never">
+      <li>Anything about Acme settling or being “out of the case.” The parties agreed not to discuss it (Stipulation 7), and your ¶11 comes close.</li>
+      <li>“My lawyers believe…” or “proximate cause” (¶12). Attorney conversations stay private, and legal conclusions aren’t yours to give (Rule 501).</li>
+      <li>“Probably Remington” flipped the breakers, or “I bet Remington was there the whole time” (¶¶8–9). Speculation (Rule 313).</li>
+      <li>Rumors: rehab, what workers said about rum and colas, “someone told me” Stone was an apprentice (¶¶5, 8, 10). Hearsay (Rule 401).</li>
+      <li>Facts your affidavit doesn’t have: that you locked or tagged the panel, labelled the ladder, mopped the floor, warned anyone, or looked at which ladder Stone took (Rules 701–702).</li>
+      <li>Upgraded certainty. Keep “pretty sure, but not certain,” “what looked like rum and cola,” “stumble a bit” and “appeared to be hung over.”</li>
+      <li>Your homeowner’s insurance, unless they ask (¶12). It makes the case about your money.</li>
+      <li>“You know how much I like saving money!” (¶11) when they ask about Harris’s fee. It’s a gift to the plaintiff.</li>
+    </ul>
+    <h2 style="margin-top:40px">The other witnesses</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Witness</th><th>Side</th><th>What they say about you</th><th>Where they’re weak</th></tr></thead><tbody id="wt"></tbody></table></div>
+    <p class="src">Paragraph numbers for other witnesses are from the public NYSBA packet. Confirm against your copy.</p>
+  </div>
+</section>
+
+<style>
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.rg ul{padding-left:1.1em;margin:0}
+.rg li{margin:0 0 10px}
+.rg li b{display:block}
+</style>
+<section data-tab="rules" class="band" hidden>
+  <div class="wrap">
+    <h2>Rules &amp; law cheat sheet</h2>
+    <div class="rg">
+      <div class="box">
+        <h3>On the stand</h3>
+        <ul>
+          <li><b>You’re bound by your affidavit</b>No new testimony. Add facts on direct and the plaintiff objects that you’re creating facts not in the record (Tournament Rule 11(a); Rule 701).</li>
+          <li><b>Contradict it, get impeached</b>The plaintiff can read your own words back to you (Rule 11(d); Rule 306).</li>
+          <li><b>Cross questions outside your affidavit</b>You may answer, but nothing that materially changes the outcome (Rule 702).</li>
+          <li><b>“Objection!” means stop</b>Stop mid-word and wait for the ruling (Tournament Rule 2).</li>
+          <li><b>Short answers on direct</b>Long answers draw a “narrative” objection, and your attorney can’t lead you (Rule 301).</li>
+          <li><b>Forgot something?</b>Your attorney can show you your affidavit to refresh your memory (Rule 303).</li>
+          <li><b>Cross</b>Leading allowed; limited to what direct covered plus your credibility (Rules 304–305).</li>
+          <li><b>Redirect</b>Up to three questions, only about what cross raised. Re-cross: up to three (Rules 308–309).</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Objections aimed at your affidavit</h3>
+        <ul>
+          <li><b>Hearsay (Rule 401)</b>What workers said about rum and colas (¶5), the “well-known” rehab story (¶10), “someone told me” Stone was an apprentice (¶8), and your own statements when your side offers them (the shout to Fred, what you told Reese, Harris and Andersen).</li>
+          <li><b>Present sense impression (Rule 405)</b>Your attorney’s best answer for the shout to Fred: you described what you saw while you saw it. There is no excited-utterance exception.</li>
+          <li><b>Party admission (Rule 402)</b>Works both ways. Stone’s “I’m about as good as I am going to get today” comes in against Stone. Your “Whatever,” and what you told Andersen and Harris, come in against you.</li>
+          <li><b>Speculation (Rule 313)</b>“Probably Remington” flipped the breakers (¶8); “I bet Remington was there the whole time” (¶9).</li>
+          <li><b>Personal knowledge and lay opinion (Rule 501)</b>You can say Stone appeared hung over, based on what you saw. You can’t say Stone “was suffering from a severe hangover” (¶12) or what the “proximate cause” was.</li>
+          <li><b>Character / other acts (Rules 202–203)</b>Stone’s rehab history can’t be used to prove Stone drank that night.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>The law</h3>
+        <ul>
+          <li><b>Labor Law §200(1)</b>The only claim against you. Worksites must give “reasonable and adequate protection” to workers.</li>
+          <li><b>Ortega v. Puccia (2008)</b>Two kinds of §200 case. Dangerous condition: the owner is liable if it created the condition or had actual or constructive notice of it. Manner of the work: the owner must have had authority to supervise or control it.</li>
+          <li><b>Tsongas v. Apex (2020)</b>Your best case: the homeowner won because it had no supervisory control. But that homeowner lived off-site. You live in the other half of the duplex, and the plaintiff will point that out.</li>
+          <li><b>Gittins v. Barbaria (2010)</b>A homeowner who never directed the work or gave the worker instructions won. That’s why the plaintiff fights so hard over your “suggestions.”</li>
+          <li><b>Hawver v. Steele (2022)</b>An open and obvious danger doesn’t erase an owner’s duty to keep premises reasonably safe. So “Stone should have seen the missing feet” isn’t enough on its own.</li>
+          <li><b>Contributory negligence</b>Your only affirmative defense: Stone drank heavily at the party, arrived drunk or hungover, and didn’t angle the ladder properly despite repeated instructions. Any fault by Stone bars recovery.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Exhibits you may be shown</h3>
+        <ul>
+          <li><b>Ladder photo</b>Stipulated to be the ladder Stone used (Stip. 5).</li>
+          <li><b>220-volt wire photo</b>Stipulated to be the line that injured Stone (Stip. 8). Taken by Andersen on October 5, 2021.</li>
+          <li><b>Hospital incident report</b>Stone was disoriented and lacked balance and coordination, “consistent with shock and/or being under the influence.” The blood-alcohol line is blank.</li>
+          <li><b>State workplace safety rule §VI.3</b>4-to-1 rule: the base no more than 3 ft out for a 12-ft ladder. Ladders should have rubberized footings to prevent slipping.</li>
+          <li><b>Andersen’s report (Nov 1, 2021)</b>Cause was the wet vinyl plus missing rubber footings. Says you acknowledged the floor was wet from the rain.</li>
+          <li><b>Harris’s report (Oct 25, 2021)</b>Sole cause was Stone’s ladder pitch. Records that you said the ladder was to be thrown out and that you didn’t recall giving Stone permission.</li>
+          <li><b>Your Answer</b>Denies Stone had permission to use the ladder; says you believed the power line was off and someone else turned it on.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.qz{max-width:780px}
+.qtop{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.qtop button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{height:8px;background:var(--panel);border-radius:99px;margin:8px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.qmeta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.qprompt{font-size:21px;font-weight:600;line-height:1.35;margin:0 0 12px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;background:var(--bg)}
+.opt.right{background:light-dark(#e2edf9,#1c2f46);border-color:var(--good);font-weight:600}
+.opt.wrong{background:light-dark(#fdeaea,#2d1818);border-color:var(--bad)}
+.fb{border-radius:10px;padding:12px 14px;margin:12px 0;background:var(--panel)}
+.fb b{display:block;margin-bottom:4px}
+.big{font-family:"Barlow Condensed",Inter,sans-serif;font-size:clamp(56px,10vw,96px);line-height:1;color:var(--acct)}
+.miss{padding:10px 0;border-top:1px solid var(--line)}
+</style>
+<section data-tab="quiz" class="band" hidden>
+  <div class="wrap qz">
+    <h2>Quiz</h2>
+    <p><span id="qn"></span> questions on facts, cross traps and the rules. Options shuffle every time. Your best full-quiz score is saved in this browser.</p>
+    <div class="qtop" id="qcats">
+      <button data-c="all" aria-pressed="true">All</button>
+      <button data-c="facts" aria-pressed="false">Facts &amp; dates</button>
+      <button data-c="cross" aria-pressed="false">Cross &amp; strategy</button>
+      <button data-c="rules" aria-pressed="false">Rules &amp; law</button>
+    </div>
+    <div id="qz"></div>
+  </div>
+</section>
+
+<style>
+.dcard{max-width:760px;border:1px solid var(--line);border-radius:16px;padding:22px}
+.dkick{font-size:14px;font-weight:600;color:var(--acct);margin-bottom:6px}
+.dprompt{font-size:22px;font-weight:600;line-height:1.35}
+.drow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.dstat{margin-top:14px;color:var(--mute)}
+</style>
+<section data-tab="drill" class="band" hidden>
+  <div class="wrap">
+    <h2>Rapid-fire drill</h2>
+    <p>A random question from your direct or the cross themes. Say your answer out loud before you reveal it. Best with a teammate reading the questions, ideally one who plays a mean cross-examiner.</p>
+    <div class="ctl">
+      <select id="dsrc" aria-label="Drill question source">
+        <option value="both">Direct + cross</option>
+        <option value="direct">Direct only</option>
+        <option value="cross">Cross only</option>
+      </select>
+    </div>
+    <div class="dcard" id="dr"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <p class="src" style="margin:0">Built from the Affidavit of Marley Miser (dated September 16, 2022) and the <a href="https://nysba.org/wp-content/uploads/2023/12/2023-Mock-Trial-Case_-EDITED-02.15.23.pdf">NYSBA 2023 Mock Trial case packet</a>. The direct questions are a draft for your team’s attorneys to rework. Model answers are suggestions in your own words; your affidavit controls.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const KEY='miser-guide-v1';
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}};
+const S=load();S.marks=S.marks||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const LBL={ok:"Ready",caution:"Watch",fix:"Leave out"};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const strip=s=>s.replace(/<[^>]+>/g,'');
+
+const D=[
+{n:1,s:"Who you are",q:"Please state your name for the court.",flag:"ok",a:"Marley Miser.",cite:"¶1",note:"Settle into the character here: 78, sharp, proud of a lifetime in construction. Calm and firm reads better to a judge than cranky."},
+{n:2,q:"How old are you?",flag:"ok",a:"78.",cite:"¶1"},
+{n:3,q:"Where do you live?",flag:"ok",a:"2597 Lancaster Road, in Depew, just outside of Gotham.",keys:["2597 Lancaster Road","Depew"],cite:"¶1"},
+{n:4,q:"What did you do for a living?",flag:"caution",a:"I was a building inspector for the City of Gotham for about 30 years. I retired five years ago.",keys:["about 30 years","retired 5 years ago"],cite:"¶1",note:"It builds your credibility, but it cuts both ways. On cross, the plaintiff will say a 30-year inspector knew exactly how dangerous a footless metal ladder and live wiring are. Say it plainly; don’t brag."},
+{n:5,q:"And before that?",flag:"caution",a:"From the age of 21, I worked in construction, building all kinds of structures: houses, apartment buildings and office buildings.",keys:["from age 21","houses, apartments, offices"],cite:"¶1",note:"Same double edge as #4. It also supports your point that construction workers should expect old wiring in old houses."},
+{n:6,s:"The house and the renovation",q:"Tell us about your home.",flag:"ok",a:"It’s a 125-year-old Victorian with 14-foot ceilings. About 50 years ago it was converted into a two-family, side-by-side duplex. I bought it about eight years ago, and I live in the right side.",keys:["125 years old","14-ft ceilings","duplex ~50 years ago","you live on the right"],cite:"¶2",note:"Watch the length (Rule 301). If you start to run long, stop after the duplex and let your attorney ask which side you live in."},
+{n:7,q:"What did you plan to do with the left side?",flag:"ok",a:"Rent it out. But when I bought the house, I didn’t have the money to get that side up to code so it could be rented.",cite:"¶2"},
+{n:8,q:"What changed?",flag:"caution",a:"About two years ago, I inherited money from my late mother’s youngest brother, my Uncle Charlie. That gave me the money to do the renovations.",keys:["Uncle Charlie","about 2 years ago"],cite:"¶¶2–3",note:"Your affidavit says $2 million. Don’t volunteer the figure, but if cross asks, say it straight: “Two million dollars.” The plaintiff will pair it with your thriftiness to suggest you cut corners on safety."},
+{n:9,q:"Whom did you hire to do the renovation?",flag:"ok",a:"Acme Construction Company.",cite:"¶3",note:"Name Acme only as the company you hired. Never say anything about what happened between Acme and Stone in the lawsuit (Stipulation 7)."},
+{n:10,q:"What work did Acme agree to do?",flag:"ok",a:"Put in new hardwood floors, take out the old drywall and put in new drywall, install new windows, and rewire the duplex.",keys:["hardwood floors","drywall","windows","rewiring"],cite:"¶3",note:"“Rewire” matters: it backs up your point that the workers should have expected old wiring behind the drywall."},
+{n:11,q:"When did the work begin?",flag:"ok",a:"August 2, 2021, on the left side of the duplex.",cite:"¶3"},
+{n:12,q:"When was it supposed to be finished?",flag:"ok",a:"November 30, 2021.",cite:"¶3"},
+{n:13,q:"Who ran the job site?",flag:"ok",a:"Reese Withers, Acme’s site supervisor.",cite:"¶3",note:"Your core theme: Acme ran the job, and Reese was the supervisor. Reese’s own affidavit says Reese was “always the sole supervisor of the Miser project” (Reese aff. ¶13). That’s for your attorney to use with Reese, not for you to quote."},
+{n:14,q:"Did you have any concerns early in the project?",flag:"caution",a:"Yes. Acme didn’t seem to have enough workers on site every day to finish on time. I counted 7 to 10 workers, including Reese. Reese assured me everything was on schedule and that the union would be bringing on another worker by August 23.",keys:["7 to 10 workers","Reese: on schedule","new worker by Aug 23"],cite:"¶3",note:"Good for showing that Acme controlled the staffing. The risk: cross will use it to show your real priority was the schedule (¶4: “My major concern was the project staying on schedule”). Your answer to that is #43."},
+{n:15,s:"Remington Stone",q:"Who arrived on August 23?",flag:"ok",a:"A new worker the union sent over, Remington Stone.",cite:"¶4",note:"Your affidavit adds that Stone worked for Home Renovator and belonged to Local 1212, but only as “my understanding.” Leave those details to Stone and Dakota."},
+{n:16,q:"How did Stone usually look when arriving for work?",flag:"ok",a:"Tired. Most days, it seemed like Stone had hardly slept at all the night before. Bloodshot eyes, and walking so slowly I thought Stone might fall over at any time.",keys:["tired","bloodshot eyes","walking slowly"],cite:"¶4",note:"Your strongest ground is what you saw with your own eyes. Describe; don’t diagnose."},
+{n:17,q:"What did you think when you saw that?",flag:"caution",a:"Honestly, I thought Stone was drunk practically every day.",cite:"¶4",note:"A lay opinion based on what you saw is allowed (Rule 501). The trap on cross: “You thought a worker was drunk every day for a month and never told anyone?” Some teams cut this question and let #16 speak for itself. Decide with your coach."},
+{n:18,q:"Did you ever talk with Stone about the work?",flag:"caution",a:"Yes. About two weeks after Stone started, I was offering some helpful suggestions, and Stone snapped at me: “Get lost you old ninny. Let me do my work.”",keys:["~2 weeks in","helpful suggestions","“old ninny”"],cite:"¶4",note:"Stone remembers it as “Let me do my work. Everything will be fine” (Stone aff. ¶13). Stick to your version. Keep the word “suggestions”: the plaintiff needs you to have given orders."},
+{n:19,q:"What did you do after that?",flag:"ok",a:"I told Reese about it. But I did not try to get Stone fired.",cite:"¶4",note:"Answers Stone’s claim that you “tried everything” to get Stone fired (Stone aff. ¶13) without you having to argue."},
+{n:20,q:"Were you in charge of this project?",flag:"ok",a:"No. Acme was doing the work, and Reese was the site supervisor. I was not in charge of this project in any way.",keys:["Acme did the work","Reese supervised","“not in charge in any way”"],cite:"¶¶3, 6",note:"The most important answer in your direct. Say it slowly and look at the judge."},
+{n:21,q:"Did you ever give the workers advice?",flag:"caution",a:"Sometimes I gave suggestions. Simply telling a worker how to do something right is not being a supervisor.",cite:"¶6",note:"This draws the sting before cross, but it also confirms you talked to workers about their work, which is the heart of the plaintiff’s “control” argument (Ortega v. Puccia; Gittins v. Barbaria). Team decision: front it here, or leave it for cross."},
+{n:22,q:"Did Reese ever ask you to do anything?",flag:"caution",a:"Reese asked me to keep an eye on the work whenever Reese was off-site. I agreed, just to help keep the project on schedule. But I was not operating as an official supervisor.",keys:["Reese asked","only when Reese was off-site","not “official”"],cite:"¶6",note:"Your most dangerous fact. It’s in your ¶6, and Reese calls you the “eyes and ears” (Reese aff. ¶13), so the plaintiff gets it either way. Said here, in your words, it sounds like a favor to Reese rather than a job. Team decision."},
+{n:23,q:"Was it your job to supply ladders or other equipment to the workers?",flag:"ok",a:"No. That was not my responsibility.",cite:"¶6",note:"Reese’s own affidavit admits workers sometimes lacked the equipment the state safety rules require (Reese aff. ¶3). That’s Acme’s problem, and your attorney’s point to make on Reese’s direct."},
+{n:24,s:"The party, September 22",q:"Where were you on the evening of September 22, 2021?",flag:"ok",a:"At the big union retirement party. My friend Fred Williams was one of the people retiring. Fred worked in building inspection with me before leaving to work in construction.",keys:["retirement party","Fred Williams retiring"],cite:"¶9"},
+{n:25,q:"How long were you at the party?",flag:"ok",a:"From about 7 p.m. to 10 p.m.",cite:"¶9",note:"Say the hours yourself. It takes the sting out of “you left at 10” on cross."},
+{n:26,q:"Did you see Remington Stone there?",flag:"ok",a:"Yes. Stone was sitting at the bar.",cite:"¶9"},
+{n:27,q:"What did you see Stone doing?",flag:"caution",a:"Knocking down what looked like rum and cola, back to back. Stone was very animated, talking to anybody and everybody who walked by.",keys:["“what looked like” rum and cola","back to back","very animated"],cite:"¶9",note:"Keep “what looked like.” You never tasted it, and diet cola looks the same. Upgrade it to “Stone was drinking rum and cola” and you can be impeached with your own affidavit (Rule 11(d))."},
+{n:28,q:"Did Stone leave the bar while you were there?",flag:"ok",a:"Only once, to go to the restroom. The whole time I was there, Stone never left the side of the bar.",cite:"¶9"},
+{n:29,q:"What happened when Stone stood up?",flag:"ok",a:"Stone appeared to stumble a bit and was caught by someone nearby.",cite:"¶9",note:"“A bit” is in your affidavit. Don’t make it bigger."},
+{n:30,q:"How did you react?",flag:"caution",a:"Without thinking, I shouted to Fred, who was near me: “I hope Remington is not driving. Remington is so loaded that Remington is going to run someone off the road!”",cite:"¶9",note:"Expect a hearsay objection (Rule 401): it’s your own out-of-court statement, offered by your side. Your attorney’s answer is present sense impression (Rule 405), since you said it while watching. If the objection is sustained, don’t worry: #27–#29 already put what you saw on the record."},
+{n:31,s:"The morning of September 23",q:"Where were you at about 7:30 the next morning?",flag:"ok",a:"Standing in front of the house as Stone was getting out of their vehicle.",cite:"¶5"},
+{n:32,q:"What did you notice about Stone?",flag:"ok",a:"Stone’s eyes were bloodshot. Stone was walking somewhat slowly, as if trying to keep their balance, and looked tired.",keys:["bloodshot eyes","slow, keeping balance","tired"],cite:"¶5"},
+{n:33,q:"Did you say anything to Stone?",flag:"ok",a:"I asked if Stone was OK. Stone replied, snarkily, “I’m about as good as I am going to get today.”",cite:"¶5",note:"No hearsay problem: Stone is the opposing party, so Stone’s own words come in as an admission (Rule 402). Deliver the quote flat and let the judge hear it."},
+{n:34,q:"Did you tell Reese how Stone looked?",flag:"caution",a:"No. I was very concerned, but I didn’t say anything to Reese. I’m still kicking myself for not speaking up.",cite:"¶5",note:"Honest regret makes you sympathetic. The risk on cross: you thought Stone was unfit and let Stone climb a ladder anyway. Say it once, sincerely, and stop."},
+{n:35,s:"The ladder",q:"What happened shortly after Stone arrived?",flag:"ok",a:"I had to leave to run an errand.",cite:"¶6"},
+{n:36,q:"Before you left, did Stone ask you anything?",flag:"ok",a:"Yes. Stone asked whether they could use the ladder in the corner.",cite:"¶6"},
+{n:37,q:"What did you say?",flag:"caution",a:"“Whatever.” I said it without looking, and without knowing exactly which ladder Stone meant.",keys:["“Whatever”","without looking","didn’t know which ladder"],cite:"¶6",note:"Expect impeachment here. Your Answer denies Stone had permission, and Harris’s report says you told Harris you didn’t recall giving permission. Don’t argue with either; repeat this answer."},
+{n:38,q:"What ladder was in that corner?",flag:"caution",a:"My old 12-foot aluminum ladder. I’d stashed it in the corner because I was in the process of throwing it away. I planned to put it out at the curb for the town’s trash pickup, but I kept forgetting.",keys:["12-ft aluminum","being thrown away","kept forgetting"],cite:"¶¶6–7",note:"Shows the ladder wasn’t meant for anyone to use. The cost: “kept forgetting” admits you left a discarded ladder in a work area, and cross will add that it had no rubber feet (¶7)."},
+{n:39,s:"The electricity",q:"Did you do anything about the electricity on the left side?",flag:"caution",a:"I’m pretty sure, but not certain, that I turned off the circuit breaker for the 220 line. There was no need for it on the left side while it was under repair.",keys:["“pretty sure, but not certain”","220 line","no need for it"],cite:"¶8",note:"Keep both halves: “pretty sure, but not certain.” Cross will follow with: no one saw you, and you told no one (¶8). Both are true. Admit them."},
+{n:40,q:"Do the two sides of the duplex share an electrical panel?",flag:"ok",a:"No. Each unit is on its own electrical panel.",cite:"¶8",note:"Lets your attorney argue in closing that someone at the left side’s panel turned the breaker back on. Never say “probably Remington” yourself; that’s speculation (Rule 313)."},
+{n:41,s:"After the accident",q:"When did you learn that Stone had been hurt?",flag:"ok",a:"When I got back from my errand. Stone had already been taken to the hospital.",cite:"¶6"},
+{n:42,q:"Looking back, is there anything you wish you had done differently?",flag:"caution",a:"Yes. I wish I had asked Reese to send Stone home that morning, before Stone got hurt. Clearly, Stone was in no shape to work that day.",cite:"¶¶5, 10",note:"Sympathetic, and it quietly shows that sending a worker home was Reese’s call, not yours. But it also admits you saw a problem and did nothing. Discuss with your coach."},
+{n:43,q:"What was your goal for this project?",flag:"ok",a:"To have it completed on time, but only if it could be done safely.",cite:"¶12",note:"End here. It answers the “schedule over safety” theme before the plaintiff stands up."}
+];
+
+const X=[
+{q:"Who turned the breaker back on?",line:"“One of the workers, probably Remington, had gone down to the electrical panel … and just started flipping all of the breakers … back on.”",cite:"¶8",why:"Speculation (Rule 313). Nobody saw it, and your affidavit says nobody saw you turn it off either.",alt:"Stop at #40: each unit has its own panel. Your attorney argues the inference in closing."},
+{q:"What have you heard about Stone’s drinking?",line:"Workers said Stone “really liked those rum and colas”; it’s “well-known” Stone “was in and out of rehab.”",cite:"¶¶5, 10",why:"Hearsay (Rule 401) with no personal knowledge (Rule 501). Using past drinking to prove Stone drank that night is barred character evidence (Rules 202–203).",alt:"Stick to what you saw yourself: #16, #27–#29, #32."},
+{q:"Did Stone have electrical training?",line:"“Someone told me that Remington was an electrical apprentice…”",cite:"¶8",why:"Hearsay. Stone’s own affidavit covers the apprenticeship.",alt:"Your attorney gets it from Stone on cross."},
+{q:"How late did Stone stay at the party?",line:"“I bet Remington was there the whole time.”",cite:"¶9",why:"Speculation: you left at 10. Stone admits leaving around 12:30 a.m., so it’s better coming from Stone.",alt:"Your attorney gets it from Stone on cross."},
+{q:"Why is Professor Harris testifying for you?",line:"“With Acme now out of the case, my attorneys asked Prof. Harris to testify on my behalf.”",cite:"¶11",why:"Comes close to the Acme settlement, which no one may mention (Stipulation 7). It also opens up Harris’s fee deal with you.",alt:"Let Harris explain Harris’s own engagement."},
+{q:"What caused the accident?",line:"“My lawyers … believe that Remington’s physical state was the proximate cause of the accident.”",cite:"¶12",why:"A lay witness can’t give a legal conclusion like “proximate cause” (Rule 501), and what your lawyers told you stays private.",alt:"Causation belongs to Harris, your expert."},
+{q:"How do you know Stone was hungover?",line:"“I now know that Remington was suffering from the effects of a severe hangover.”",cite:"¶12",why:"You can’t know what was in Stone’s body (Rule 501).",alt:"Use “appeared,” as your ¶9 does: Stone appeared to be hung over."},
+{q:"What did you tell the experts about the floor?",line:"You told Harris the floor was “a little damp” and say you told Andersen the same.",cite:"¶11",why:"Your own out-of-court statements, offered by your side, are hearsay. Worse, Andersen says you admitted the floor was wet (Andersen aff. ¶10). Raising it invites that fight.",alt:"Say nothing about the floor on direct."},
+{q:"Did you know about the wiring behind the drywall?",line:"You knew of old, exposed wires, including a 220-volt dryer line, and “never told the workers about those old electrical wires.”",cite:"¶7",why:"The plaintiff’s best fact for a dangerous-condition claim (created it or knew about it: Ortega v. Puccia). Cross will raise it. If your team insists on fronting it, use ¶7’s framing: workers should expect old wiring behind the drywall in a house this old.",alt:"Let the plaintiff raise it, and answer as in the Cross tab."},
+{q:"Why does this case matter to you?",line:"“All I need is for my homeowner’s insurance to go up”; “all the scoundrels come looking for a share by hook or by crook.”",cite:"¶¶10, 12",why:"Turns the trial into you protecting your money, and “scoundrels” makes you look biased against Stone.",alt:"Close with #43: on time, but only if it could be done safely."}
+];
+
+const T=[
+{t:"You were the boss when Reese was gone",src:"Your ¶¶4, 6; Stone aff. ¶13; Reese aff. ¶13; Dakota aff. ¶9; Complaint. Law: Ortega v. Puccia, Tsongas, Gittins. This is the plaintiff’s main road to winning.",qs:[
+{q:"You’d often stand by and watch the workers, especially the younger ones.",a:"Yes.",tip:"Your ¶4 says exactly that. Admit it and wait."},
+{q:"Reese asked you to keep an eye on the work whenever Reese was off-site.",a:"Yes, and I agreed, just to help keep the project on schedule.",tip:"¶6. Don’t deny it. Add “but I wasn’t the official supervisor” only if you get room."},
+{q:"And Reese was off-site a lot.",a:"Reese was off-site at times, yes.",tip:"Your affidavit doesn’t say how often. Don’t estimate. Reese’s affidavit says “for extended periods” on some days (Reese aff. ¶13); let them read Reese’s words, not yours."},
+{q:"You gave the workers instructions on how to do their jobs.",a:"I gave suggestions on how to do things right.",tip:"Hold the word “suggestions” (¶6). The plaintiff wants you to say “instructions” or “orders.”"},
+{q:"You even helped install the hardwood floors.",a:"Yes, I assisted with that.",tip:"It’s in ¶6 and in the Complaint. Admit it and stop."},
+{q:"You’d agree you were Reese’s “eyes and ears” when Reese was away.",a:"I kept an eye on the work when Reese was away, because Reese asked me to.",tip:"“Eyes and ears” is Reese’s phrase (Reese aff. ¶13), not yours. Answer with your own words from ¶6."},
+{q:"If you weren’t in charge, why did Stone have to ask you before using the ladder?",a:"It was my ladder.",tip:"A clever trap. Ownership isn’t authority; keep it that short."},
+{q:"You live in the other half of the duplex. You were there every day.",a:"I live in the right side, yes.",tip:"The homeowner who won in Tsongas lived off-site. Your affidavit doesn’t say you were there every day, so don’t agree to “every day.”"}
+]},
+{t:"Your ladder",src:"Your ¶¶6–7; Answer ¶9; Harris report; State safety rule §VI.3; Hawver v. Steele.",qs:[
+{q:"The ladder Stone used was yours.",a:"Yes, my old 12-foot aluminum ladder."},
+{q:"It was missing its rubber feet.",a:"Yes, it was.",tip:"Your ¶7 says so, and every expert agrees."},
+{q:"You knew it was missing its rubber feet before September 23.",a:"Coach decision: your affidavit says you were throwing the ladder away but never says when you noticed the missing feet.",tip:"Don’t make up an answer on the stand. “I didn’t know” may be called a new material fact (Rules 701–702); “Yes” hands the plaintiff notice. Settle it with your coach before trial."},
+{q:"The state safety rules say ladders should have rubberized footings.",a:"That’s what the rule says, yes.",tip:"It’s an exhibit. Don’t fight a written rule, especially as a former inspector."},
+{q:"You were throwing it away because it was junk, but you left it in a room where people were working.",a:"I planned to put it out at the curb for trash pickup, and I kept forgetting.",tip:"¶7, nearly word for word. Don’t add excuses beyond that."},
+{q:"You never put a sign on it or told anyone not to use it.",a:"No, I didn’t.",tip:"Your affidavit mentions no sign or warning. Never invent one (Rule 702)."},
+{q:"Stone asked if they could use it, and you said “Whatever.”",a:"Yes. I said it without looking, and without knowing exactly which ladder Stone meant."},
+{q:"You didn’t look because you didn’t care.",a:"I was on my way out to run an errand.",tip:"True and calm. Don’t get defensive."},
+{q:"When Professor Harris interviewed you, you said you didn’t recall giving Stone permission. Now you remember saying “Whatever”?",a:"I recall Stone asking about the ladder in the corner, and I said “Whatever,” without looking.",tip:"The Harris report and your Answer (which denies permission) both cut against ¶6. Don’t argue with them; repeat your affidavit. Whether “Whatever” counts as permission is for your attorney to argue."},
+{q:"As a former building inspector, you know a metal ladder with no feet on wet vinyl is dangerous.",a:"Vinyl can be very slippery when wet, yes. But I didn’t know which ladder Stone was taking.",tip:"First half is your ¶7. Admit it; the second half is your ¶6."}
+]},
+{t:"The live wire",src:"Your ¶¶7–8; Answer ¶15; Harris aff. ¶13 (your own expert: a live 220 line in a work area should be disabled, marked and secured).",qs:[
+{q:"You knew there were old, exposed electrical wires behind the drywall.",a:"Yes.",tip:"¶7. Admit it cleanly. Hesitating here looks worse than the fact."},
+{q:"And one of them was a powerful 220-volt line for the clothes dryer.",a:"Yes."},
+{q:"You never told the workers about those wires.",a:"No, I didn’t. In a house this old, construction workers should expect to find old wiring behind the drywall.",tip:"Both sentences are your ¶7. If the attorney cuts you off after “No, I didn’t,” let it go; your attorney can bring the second sentence back on redirect."},
+{q:"Acme’s workers were tearing out the drywall right where those wires were.",a:"The drywall was being replaced, yes.",tip:"That’s from the contract in your ¶3. Don’t guess where exactly they were working."},
+{q:"You’re not certain you turned off that breaker.",a:"I’m pretty sure, but not certain."},
+{q:"Nobody saw you turn it off.",a:"No."},
+{q:"And you never told anyone you’d turned it off.",a:"No, I didn’t.",tip:"Both are in ¶8. Admit them. Your attorney’s point: no one had a reason to turn it back on."},
+{q:"You didn’t tag the breaker or lock the panel.",a:"I didn’t tell anyone I’d turned it off.",tip:"Your affidavit says nothing about tags or locks. Saying you locked it would be a new, outcome-changing fact (Rule 702). Coach decision if they press."},
+{q:"So you have no idea who turned the breaker back on.",a:"No, I don’t know who did.",tip:"Don’t say “probably Remington” (¶8). It’s speculation, it gets struck, and it makes you look like you blame Stone without facts."},
+{q:"Thirty years as an inspector: you know code requires a live line in a work area to be disabled, marked and secured.",a:"I’m pretty sure I turned off that breaker.",tip:"Your own expert says it (Harris aff. ¶13), so don’t fight the code point. Go back to your anchor."}
+]},
+{t:"The wet floor",src:"Your ¶¶7, 11; Andersen aff. ¶10 and report; Harris aff. ¶11 and report; Reese aff. ¶14; Stone aff. ¶16.",qs:[
+{q:"It rained hard the night before the accident.",a:"It rained pretty good overnight, yes.",tip:"Use your own words from ¶7."},
+{q:"Some windows on the left side were out, so rain got onto the floors.",a:"Yes, some water got onto the floors."},
+{q:"That floor is vinyl, and vinyl is very slippery when wet.",a:"It can be, yes.",tip:"¶7 says vinyl “can be very slippery when wet.”"},
+{q:"You saw the water on the floor that morning, before you left.",a:"Coach decision: your affidavit says water got onto the floors, but not whether you saw it that morning.",tip:"Stone says you “saw the water on the floor” (Stone aff. ¶16). Settle your answer with your coach. Never claim someone mopped it or that you warned anyone."},
+{q:"You told Andersen the floor was wet from the rain.",a:"I told Andersen the floor was a little damp from the rain.",tip:"Andersen says you “acknowledged that the floor was wet” (Andersen aff. ¶10). Your ¶11 says “a little damp.” Stick to your words; don’t argue."},
+{q:"“A little damp”? Your affidavit says it “rained pretty good” and water got onto the floors.",a:"Both are true. It rained pretty good overnight, and the floor was a little damp.",tip:"The plaintiff’s cleanest inconsistency attack on you. Practise this one out loud."}
+]},
+{t:"What you really saw at the party",src:"Your ¶¶5, 9; Reese aff. ¶13; Stone aff. ¶¶17–19, 21; Dakota aff. ¶8.",qs:[
+{q:"You were at that party to celebrate your friend Fred, not to watch Stone.",a:"Fred was retiring, yes. And I saw what Stone was doing at the bar."},
+{q:"You left at about 10 p.m.",a:"Yes."},
+{q:"So you have no idea what Stone drank after 10.",a:"No. I wasn’t there after 10."},
+{q:"Yet you told Reese you saw Stone drinking all night.",a:"I told Reese what I saw while I was there.",tip:"Reese says you said “drinking all night” (Reese aff. ¶13). Don’t deny saying it; your affidavit says you were there 7 to 10."},
+{q:"You never tasted Stone’s drink.",a:"No."},
+{q:"You never asked the bartender what it was.",a:"No.",tip:"Reese asked Martim (Reese aff. ¶10). You didn’t; don’t claim otherwise."},
+{q:"Diet cola looks exactly like rum and cola.",a:"It looked like rum and cola to me.",tip:"That’s your ¶9: “what looked like rum and cola.” Don’t claim you could tell them apart."},
+{q:"Stone stumbled once, after hours on a bar stool.",a:"Stone appeared to stumble a bit and was caught by someone nearby.",tip:"Keep “a bit.” Upgrading it gets you impeached; downgrading it gives them the point."},
+{q:"The only person who heard your “so loaded” comment, Fred, has died.",a:"Yes, sadly. Fred passed away recently."},
+{q:"Your idea that it was rum came from workers saying Stone liked rum and colas.",a:"I went by what I saw.",tip:"Never repeat the workers’ talk yourself. It’s hearsay (¶5)."}
+]},
+{t:"You saw it and did nothing",src:"Your ¶¶4–5, 9–10, 12; Stone aff. ¶15.",qs:[
+{q:"You thought Stone was drunk practically every day.",a:"That’s what I thought, yes."},
+{q:"Yet before the accident you never told Reese you thought Stone was drunk.",a:"Before the accident, I told Reese about Stone calling me an old ninny.",tip:"That’s the only report to Reese your affidavit mentions before September 23 (¶4). If they insist on a yes or no, the honest answer is “No.”"},
+{q:"On September 23 you saw bloodshot eyes and an unsteady walk, and you said nothing to Reese.",a:"That’s right. I was very concerned, and I’m still kicking myself for not speaking up."},
+{q:"Because your major concern was keeping the project on schedule.",a:"My goal was to finish on time, but only if it could be done safely.",tip:"If they read your ¶4 (“My major concern was the project staying on schedule…”), admit you wrote it. That line was about putting up with Stone, and ¶12 says safety came first."},
+{q:"Bloodshot eyes and a slow walk are also what anyone looks like after very little sleep.",a:"Stone looked tired, yes.",tip:"Don’t fight it. Your affidavit says “appeared to be tired” too (¶5)."},
+{q:"“I’m about as good as I am going to get today” could easily be a joke.",a:"It sounded snarky to me.",tip:"Your ¶5 word is “snarkily.” Give your impression once and don’t argue past it."}
+]},
+{t:"Bias and money",src:"Your ¶¶2, 4, 10–12; Harris aff. ¶¶3–4, 18.",qs:[
+{q:"You called Stone “completely worthless.”",a:"Yes, I did.",tip:"Admit it without a second insult."},
+{q:"Stone called you an “old ninny,” and that stuck with you.",a:"It was uncalled for. I was just trying to be helpful."},
+{q:"You inherited two million dollars.",a:"Yes, from my Uncle Charlie."},
+{q:"And you watch every penny.",a:"I’ve always lived modestly, yes.",tip:"¶2. Being thrifty isn’t a crime; say it with a little pride."},
+{q:"Too thrifty to throw out a broken ladder.",a:"I kept forgetting to put it out at the curb.",tip:"Your affidavit never says you kept it to save money. Don’t accept that premise."},
+{q:"You believe people with money get targeted “by hook or by crook.” You think Stone is one of those scoundrels.",a:"Once you come into some money, people do come looking for a share.",tip:"¶10. Don’t call Stone a scoundrel on the stand."},
+{q:"Your expert, Professor Harris, is charging you only for court time.",a:"Yes.",tip:"¶11. Never add “You know how much I like saving money!”"},
+{q:"Harris was hired by Acme first.",a:"Yes, Acme hired the professor first.",tip:"Say nothing about why Harris now testifies for you (Stipulation 7)."},
+{q:"You called Andersen a “hack” who makes up stories for money.",a:"Yes, I said that.",tip:"Short and done. Explaining makes it worse."},
+{q:"You’re worried about your homeowner’s insurance going up.",a:"I would rather it didn’t, yes.",tip:"It’s in ¶12, so admit it calmly. Then stop."}
+]}
+];
+
+const RD=[
+["Your supervision","Who was the site supervisor on your project?","Reese Withers, Acme’s site supervisor.","¶¶3, 6"],
+["“Keep an eye on the work”","Were you ever an official supervisor on this project?","No. I just agreed to help Reese keep the project on schedule.","¶6"],
+["“Whatever”","When Stone asked about the ladder, where were you going?","Out to run an errand. I didn’t look at which ladder Stone meant.","¶6"],
+["The breaker","Was there any reason for the 220 line to be on in the left side?","No. There was no need for it there while it was under repair.","¶8"],
+["The wires","In a house this old, what should construction workers expect behind the drywall?","Old wiring.","¶7"],
+["Not telling Reese","Whom would you have had to ask to send Stone home?","Reese.","¶10"]
+];
+
+const W=[
+["Remington Stone","Plaintiff","You watched, “butted in” and gave orders “as if Miser was our supervisor”; you said “Whatever” and walked away; you “had to know” the ladder and wet floor were an accident waiting to happen; you saw the water and should have mopped; you tried to get Stone fired; calls you a “cantankerous curmudgeon.”","Admits rum and cola was a favorite drink and ordering “the usual”; the 2019 hungover-at-work incident; the stumble; leaving around 12:30 a.m.; Reese told Stone several times to angle the ladder. Only “vaguely recalls” Reese telling the crew to listen to you, and never says you knew about the wire. (Stone aff. ¶¶7–10, 13, 15–19, 21–22)"],
+["Dakota Springs","Plaintiff; Stone’s guide-parent","Has “little regard for property owners like Marley”; heard you pry into people’s lives; assumes you must have been asked to oversee the work; blames you for the ladder, the floor and the wire.","Wasn’t at the site on September 23. The supervision claim comes secondhand from Stone and other workers. At the party only briefly, leaving before 9 p.m. Family loyalty is a bias point. (Dakota aff. ¶¶3, 8–9)"],
+["Alexis Andersen","Plaintiff’s expert","The wet vinyl and missing rubber feet caused the slip; the 4-to-1 rule is “inapplicable”; says you acknowledged the floor was wet from the rain.","Hired by Stone’s attorneys. Inspected October 5, when the floor was completely dry, so couldn’t recreate the conditions. (Andersen aff. ¶¶8–11; report)"],
+["Reese Withers","Defense (Acme’s site supervisor)","Mostly helps you: Stone drank glass after glass of a dark liquid until 11 p.m.; didn’t pitch the ladder; Reese was “always the sole supervisor.” But also: you were Reese’s “eyes and ears,” giving instructions to new workers; the ladder “belonged to Marley”; you said Stone was drinking “all night.”","The nephew motive (bias); didn’t see the accident; the Martim quote is hearsay; admits closing an eye to sloppy work and that workers sometimes lacked required equipment. (Reese aff. ¶¶3, 5, 10, 12–14)"],
+["Prof. Skyler Harris","Defense expert (first Acme’s, now yours)","Sole cause was Stone’s ladder pitch; a properly pitched ladder wouldn’t have slid; says witnesses called the floor “barely wet.” Also: a live 220 line in a work area should be disabled, marked and secured. Report says you didn’t recall giving permission.","Acme is the university’s largest donor, and the department’s funding grew to $450,000. Switched from Acme to you, charging you only court time. Test used a dry floor with two quarts of water. Got Stone’s height and weight wrong. (Harris aff. ¶¶3–4, 11–13, 18; report)"]
+];
+
+const TL=[
+{e:"Your background"},
+{d:"Age 21",t:"Start working in construction: houses, apartment buildings, office buildings.",c:"¶1"},
+{d:"About 30 years",t:"Building inspector for the City of Gotham.",c:"¶1"},
+{d:"5 years before the affidavit",t:"Retire.",c:"¶1"},
+{d:"8 years before",t:"Buy the 125-year-old Victorian duplex. Live on the right side; plan to rent the left but can’t afford to bring it up to code.",c:"¶2"},
+{d:"2 years before",t:"Inherit $2 million from Uncle Charlie, your late mother’s youngest brother.",c:"¶2"},
+{e:"The renovation"},
+{d:"Aug 2, 2021",t:"Acme starts on the left side: hardwood floors, drywall, windows, rewiring.",c:"¶3"},
+{d:"Early Aug 2021",t:"You worry Acme is short-handed: 7 to 10 workers. Reese says the union will send another worker by August 23.",c:"¶3"},
+{d:"Mon, Aug 23, 2021",t:"The union sends Remington Stone (Home Renovator; Local 1212).",c:"¶4"},
+{d:"Aug–Sept 2021",t:"Stone looks tired most days; you think Stone is drunk practically every day. You often watch the workers, especially the young ones.",c:"¶4",h:1},
+{d:"About 2 weeks in",t:"“Get lost you old ninny. Let me do my work.” You tell Reese, but don’t try to get Stone fired.",c:"¶4",h:1},
+{d:"Whenever Reese is away",t:"You keep an eye on the work, as Reese asked. You also help install the hardwood floors.",c:"¶6",h:1},
+{d:"2 weeks before Sept 23",t:"You overhear workers saying Stone really likes rum and colas.",c:"¶5"},
+{e:"September 22–23, 2021"},
+{d:"Sept 22, 7–10 p.m.",t:"Fred Williams’s retirement party. Stone at the bar knocking back what looked like rum and cola; one stumble; you shout to Fred, “so loaded.”",c:"¶9",h:1},
+{d:"Overnight",t:"It rains pretty good. Water comes through the missing windows onto the vinyl floor.",c:"¶7",h:1},
+{d:"Sept 23, about 7:30 a.m.",t:"Stone arrives: bloodshot eyes, slow walk, tired. “I’m about as good as I am going to get today.” You say nothing to Reese.",c:"¶5",h:1},
+{d:"Sept 23, before your errand",t:"Stone asks to use “the ladder in the corner.” You say “Whatever,” without looking.",c:"¶6",h:1},
+{d:"Sept 23, while you’re out",t:"Your 12-ft aluminum ladder, with no rubber feet, slips and hits the live 220-volt line. Stone goes to the hospital.",c:"¶¶6–7; Case Summary"},
+{d:"Sept 23, after",t:"You tell Reese that Stone shouldn’t have reported to work, because Stone appeared hung over.",c:"¶9"},
+{e:"Afterward"},
+{d:"Sept 30, 2021",t:"Harris visits. You say the ladder was to be thrown out and that you don’t recall giving Stone permission.",c:"Harris report",h:1},
+{d:"Oct 5, 2021",t:"Andersen visits; the floor is dry. Andersen says you acknowledged the floor was wet from the rain.",c:"Andersen aff. ¶10",h:1},
+{d:"Sept 16, 2022",t:"You sign your affidavit.",c:"Affidavit"}
+];
+
+const K=[
+["2597 Lancaster Rd.","Your address, Depew","¶1"],
+["78","Your age","¶1"],
+["~30 years","Gotham building inspector; retired 5 years ago","¶1"],
+["Age 21","Started in construction","¶1"],
+["125 years","The Victorian; 14-ft ceilings","¶2"],
+["Right side","Where you live; work was on the left","¶¶2–3"],
+["$2 million","From Uncle Charlie","¶2"],
+["Aug 2, 2021","Work starts","¶3"],
+["Nov 30, 2021","Projected finish","¶3"],
+["7 to 10","Workers on site, incl. Reese","¶3"],
+["Aug 23, 2021","Stone arrives","¶4"],
+["7–10 p.m.","You at the party","¶9"],
+["7:30 a.m.","Stone arrives September 23","¶5"],
+["12-ft aluminum","Your ladder, no rubber feet","¶¶6–7"],
+["220 volts","Dryer line behind the drywall","¶7"],
+["Fred Williams","Your friend retiring; has since died","¶9"]
+];
+
+const QZ=[
+{c:"facts",q:"How old is Marley Miser?",o:["78","75","81","68"],e:"",s:"¶1"},
+{c:"facts",q:"What is Miser’s address?",o:["2597 Lancaster Road, Depew","2579 Lancaster Road, Depew","2597 Lancaster Road, Gotham","625 W. Johnson Street, Depew"],e:"625 W. Johnson Street is Reese’s address.",s:"¶1"},
+{c:"facts",q:"How long was Miser a building inspector?",o:["About 30 years","About 20 years","About 40 years","About 25 years"],e:"For the City of Gotham, until retiring five years before the affidavit.",s:"¶1"},
+{c:"facts",q:"When did Miser start working in construction?",o:["At age 21","At age 18","At age 30","After retiring as an inspector"],e:"Houses, apartment buildings and office buildings.",s:"¶1"},
+{c:"facts",q:"How old is Miser’s house?",o:["125 years","150 years","100 years","75 years"],e:"A Victorian with 14-foot ceilings.",s:"¶2"},
+{c:"facts",q:"How high are the ceilings?",o:["14 feet","12 feet","10 feet","16 feet"],e:"",s:"¶2"},
+{c:"facts",q:"When was the house converted to a duplex?",o:["About 50 years ago","About 25 years ago","About 8 years ago","About 100 years ago"],e:"Miser bought it about eight years ago.",s:"¶2"},
+{c:"facts",q:"Which side of the duplex does Miser live in?",o:["The right side","The left side","The upstairs unit","Neither; Miser lives elsewhere"],e:"The renovation was on the left side.",s:"¶¶2–3"},
+{c:"facts",q:"Who left Miser the inheritance?",o:["Uncle Charlie, Miser’s late mother’s youngest brother","Miser’s late mother","Fred Williams","A cousin"],e:"About two years before the affidavit.",s:"¶2"},
+{c:"facts",q:"How much did Miser inherit?",o:["$2 million","$1 million","$200,000","$5 million"],e:"",s:"¶2"},
+{c:"facts",q:"When did the renovation start?",o:["August 2, 2021","August 23, 2021","September 1, 2021","July 2, 2021"],e:"August 23 is when Stone arrived.",s:"¶3"},
+{c:"facts",q:"When was the project supposed to be finished?",o:["November 30, 2021","December 31, 2021","October 31, 2021","September 30, 2021"],e:"",s:"¶3"},
+{c:"facts",q:"How many workers did Miser count on site?",o:["7 to 10, including Reese","3 to 5","12 to 15","Exactly 8"],e:"Miser worried Acme was short-handed.",s:"¶3"},
+{c:"facts",q:"Which of these was NOT part of Acme’s contract?",o:["Replacing the roof","New hardwood floors","New windows","Rewiring the duplex"],e:"The contract also covered taking out and putting in drywall.",s:"¶3"},
+{c:"facts",q:"According to Miser, what did Stone say when Miser offered suggestions?",o:["“Get lost you old ninny. Let me do my work.”","“Let me do my work. Everything will be fine.”","“Mind your own business, Marley.”","“I’m about as good as I am going to get today.”"],e:"The second option is Stone’s version (Stone aff. ¶13).",s:"¶4"},
+{c:"facts",q:"When did the “old ninny” exchange happen?",o:["About two weeks after Stone started","On Stone’s first day","The day before the accident","At the retirement party"],e:"Miser told Reese about it.",s:"¶4"},
+{c:"facts",q:"About what time did Miser see Stone arrive on September 23?",o:["7:30 a.m.","7:00 a.m.","8:00 a.m.","6:30 a.m."],e:"Bloodshot eyes, slow walk, tired.",s:"¶5"},
+{c:"facts",q:"Whom did Miser tell about Stone’s condition that morning, before the accident?",o:["No one","Reese","Dakota","The rest of the crew"],e:"“I was very concerned, but I did not say anything to Reese.”",s:"¶5"},
+{c:"facts",q:"Why was Miser away when the accident happened?",o:["Running an errand","At a doctor’s appointment","Meeting Professor Harris","Back in the right side of the duplex"],e:"",s:"¶6"},
+{c:"facts",q:"What exactly did Miser say when Stone asked about the ladder?",o:["“Whatever.”","“Sure, go ahead.”","“Use the fiberglass one.”","“Ask Reese.”"],e:"Without looking and without knowing exactly which ladder Stone meant.",s:"¶6"},
+{c:"facts",q:"What was the ladder?",o:["Miser’s old 12-foot aluminum ladder","Miser’s 14-foot aluminum ladder","Acme’s 12-foot fiberglass ladder","Home Renovator’s 8-foot ladder"],e:"Missing its rubber feet.",s:"¶¶6–7"},
+{c:"facts",q:"Why was the ladder in the corner?",o:["Miser was throwing it away and kept forgetting to put it at the curb","Acme stored it there","Miser was using it for repairs","Reese assigned it to Stone"],e:"",s:"¶¶6–7"},
+{c:"facts",q:"What did the 220-volt line power?",o:["The clothes dryer","The stove","The furnace","The air conditioner"],e:"",s:"¶7"},
+{c:"facts",q:"How sure is Miser about turning off the 220 breaker?",o:["“Pretty sure, but not certain”","Certain","Doesn’t remember at all","Knows Reese turned it off"],e:"No one saw it, and Miser told no one.",s:"¶8"},
+{c:"facts",q:"How are the duplex’s electrical panels set up?",o:["Each unit has its own panel","One shared panel","Three panels","An old fuse box"],e:"",s:"¶8"},
+{c:"facts",q:"When was Miser at the retirement party?",o:["About 7 to 10 p.m.","7 to 11 p.m.","8 p.m. to midnight","6 to 9 p.m."],e:"Reese left at 11; Stone around 12:30 a.m.",s:"¶9"},
+{c:"facts",q:"Whose retirement brought Miser to the party?",o:["Fred Williams","Martim","Earl","Uncle Charlie"],e:"Fred has since died.",s:"¶9"},
+{c:"facts",q:"While Miser was at the party, how many times did Stone leave the bar?",o:["Once, to go to the restroom","Never","Twice","Stone was dancing most of the night"],e:"",s:"¶9"},
+{c:"facts",q:"What is Professor Harris charging Miser?",o:["Only court time","Nothing","Full hourly rates","A flat $2,000"],e:"Acme hired Harris first.",s:"¶11"},
+{c:"facts",q:"When did Miser sign the affidavit?",o:["September 16, 2022","September 30, 2022","September 5, 2022","September 23, 2021"],e:"September 30 is Reese’s; September 5 is Stone’s.",s:"Affidavit"},
+{c:"cross",q:"Which sentence from your ¶6 does the plaintiff most want you to admit?",o:["Reese asked you to keep an eye on the work whenever Reese was off-site","You hired Acme Construction","You live in the right side","You left to run an errand"],e:"It supports the “authority to supervise or control” route under Ortega v. Puccia.",s:"¶6"},
+{c:"cross",q:"Asked whether you gave workers “instructions,” what word should you use?",o:["Suggestions","Orders","Directions","Commands"],e:"Your ¶6: “Simply telling a worker how to do something right is not being a supervisor.”",s:"¶6"},
+{c:"cross",q:"Andersen says you “acknowledged that the floor was wet.” Your best answer?",o:["“I told Andersen the floor was a little damp from the rain.”","“Andersen is a hack.”","“The floor was bone dry.”","“I never spoke to Andersen.”"],e:"Stick to your words in ¶11. Don’t argue.",s:"¶11; Andersen aff. ¶10"},
+{c:"cross",q:"Harris’s report says you didn’t recall giving permission. What do you do?",o:["Repeat your affidavit: you said “Whatever” without looking","Deny ever saying “Whatever”","Say Harris made it up","Say Stone took the ladder without asking"],e:"Your attorney argues what “Whatever” meant; you don’t.",s:"¶6; Harris report"},
+{c:"cross",q:"“Who turned the breaker back on?” Best answer:",o:["“I don’t know who did.”","“Probably Remington.”","“Reese.”","“Acme’s electricians.”"],e:"“Probably Remington” is speculation (Rule 313).",s:"¶8"},
+{c:"cross",q:"Why keep “what looked like” when describing Stone’s drink?",o:["You never tasted it or asked, and upgrading invites impeachment","It sounds more confident","The judge requires those exact words","It makes the statement a hearsay exception"],e:"Diet cola looks the same.",s:"¶9; Rule 11(d)"},
+{c:"cross",q:"Which line should you never say on the stand?",o:["“With Acme now out of the case…”","“I’m pretty sure I turned off the breaker.”","“I said ‘Whatever.’”","“I left at about 10 p.m.”"],e:"No one may comment on the Acme settlement.",s:"Stipulation 7; ¶11"},
+{c:"cross",q:"Why might the plaintiff welcome “I thought Stone was drunk practically every day”?",o:["It suggests you saw a danger for a month and did nothing","It’s hearsay","It shows you were drinking too","It contradicts Reese"],e:"That’s why #17 is a coach decision.",s:"¶4"},
+{c:"cross",q:"What is the plaintiff’s strongest “dangerous condition” fact against you?",o:["You knew of exposed wires, including a 220-volt line, and never told the workers","You hired Acme","You went to the party","You inherited money"],e:"An owner who created a condition or knew of it can be liable (Ortega v. Puccia).",s:"¶7"},
+{c:"cross",q:"“As an inspector, you know code requires a live line in a work area to be disabled, marked and secured.” Best answer?",o:["“I’m pretty sure I turned off that breaker.”","“Code doesn’t apply to homeowners.”","“I locked the panel.”","“Remington turned it back on.”"],e:"Your own expert says it (Harris aff. ¶13). Never invent a lock.",s:"¶8"},
+{c:"cross",q:"Why does Fred Williams’s death matter?",o:["No one can confirm your “so loaded” shout","Fred was the bartender","Fred saw the accident","Fred was Stone’s supervisor"],e:"",s:"¶9"},
+{c:"cross",q:"Reese says you told Reese Stone drank “all night.” Best answer?",o:["“I told Reese what I saw while I was there.”","“Reese is lying.”","“I stayed until midnight.”","“Everyone knew Stone drank all night.”"],e:"You were there 7 to 10 p.m.",s:"¶9; Reese aff. ¶13"},
+{c:"rules",q:"Your side offers your shout to Fred. Likely objection and response?",o:["Hearsay; your attorney argues present sense impression","Speculation; argue state of mind","Leading; rephrase the question","Narrative; shorten the answer"],e:"There is no excited-utterance exception in these rules.",s:"Rules 401, 405"},
+{c:"rules",q:"Why is there no hearsay problem with Stone’s “about as good as I am going to get today”?",o:["It’s Stone’s own statement, offered against Stone: a party admission","It’s a present sense impression","It isn’t a statement","The parties stipulated to it"],e:"The same rule lets the plaintiff use your “Whatever” against you.",s:"Rule 402"},
+{c:"rules",q:"Testifying that workers said Stone liked rum and colas draws which objection?",o:["Hearsay","Speculation","Leading","Improper redirect"],e:"",s:"¶5; Rule 401"},
+{c:"rules",q:"What is the only affirmative defense in your Answer?",o:["Contributory negligence","Assumption of risk","Comparative negligence","Statute of limitations"],e:"Drinking, arriving drunk or hungover, and not angling the ladder despite instructions.",s:"Miser Answer"},
+{c:"rules",q:"In Nirvana, if the judge finds Stone was partly at fault, what happens?",o:["Stone recovers nothing","Stone’s recovery is reduced by a percentage","You pay half","There’s a new trial"],e:"Nirvana is a contributory-negligence state.",s:"Case Summary"},
+{c:"rules",q:"Under Ortega v. Puccia, when is an owner liable for a dangerous condition?",o:["If it created the condition or had actual or constructive notice of it","Whenever it owns the property","Only if it was on site that day","Only if it hired the contractor"],e:"For the manner of the work, it needs authority to supervise or control.",s:"Related Cases"},
+{c:"rules",q:"Why is Tsongas v. Apex less helpful to you than it looks?",o:["That homeowner lived off-site; you live in the other half of the duplex","It ruled against the homeowner","It only covers scaffolds","It was decided under §240(1)"],e:"The appeals court dismissed the claim for lack of supervisory control.",s:"Related Cases"},
+{c:"rules",q:"What does Hawver v. Steele mean for your case?",o:["An open and obvious danger doesn’t erase an owner’s duty to keep premises reasonably safe","Homeowners are never liable","Only experts can testify about ladders","Ladders are exempt from §200"],e:"So “Stone should have seen the missing feet” isn’t enough alone.",s:"Related Cases"},
+{c:"rules",q:"How many redirect questions does your attorney get?",o:["Up to three, only on topics raised on cross","Five","Unlimited","One"],e:"Re-cross is also limited to three.",s:"Rules 308–309"},
+{c:"rules",q:"Why must you never say your lawyers believe Stone’s condition was the “proximate cause”?",o:["It’s a legal conclusion a lay witness can’t give, and it reveals what your lawyers told you","It’s hearsay from Harris","It’s speculation about Stone’s sleep","It’s character evidence"],e:"",s:"¶12; Rule 501"},
+{c:"rules",q:"If you contradict your affidavit on the stand, what can happen?",o:["The plaintiff impeaches you with it","The judge ignores the contradiction","Your attorney corrects it without objection","The round is stopped"],e:"",s:"Tournament Rule 11(d); Rule 306"},
+{c:"rules",q:"Under the state safety rule, how far out can the base of a 12-foot ladder be?",o:["3 feet","4 feet","2 feet","6 feet"],e:"The 4-to-1 rule. The rule also says ladders should have rubberized footings.",s:"Safety rule §VI.3"},
+{c:"rules",q:"What is stipulated about the ladder exhibit?",o:["It’s the ladder Stone used","It was bought new in 2021","It had rubber feet","It belonged to Acme"],e:"",s:"Stipulation 5"},
+{c:"rules",q:"Can you say Stone “appeared to be hung over”?",o:["Yes: a lay opinion based on what you saw","No: only experts can give opinions","Only if Stone agrees","Only on redirect"],e:"But not “I now know Stone was suffering from a severe hangover.”",s:"Rule 501"}
+];
+
+/* overview */
+const cnt={ok:0,caution:0};D.forEach(d=>cnt[d.flag]++);cnt.fix=X.length;
+const tot=D.length+X.length;
+const fcol={ok:"var(--good)",caution:"var(--warn)",fix:"var(--bad)"};
+$('#flags').innerHTML=["ok","caution","fix"].map(k=>`<div class="fl"><span>${LBL[k]}</span><i style="width:${cnt[k]/tot*100}%;background:${fcol[k]}"></i><b>${cnt[k]}</b></div>`).join('');
+$('#kn').innerHTML=K.map(k=>`<div><strong>${k[0]}</strong><span>${k[1]}</span><p class="cite">${k[2]}</p></div>`).join('');
+$('#gowatch').addEventListener('click',()=>{$('#df').value='caution';rd()});
+document.querySelectorAll('.dn').forEach(e=>e.textContent=D.length);
+$('#navdirect').textContent=`Direct (${D.length})`;
+
+/* timeline */
+$('#tl').innerHTML=TL.map(x=>x.e?`<li class="era">${x.e}</li>`:`<li class="ev${x.h?' hot':''}"><time>${x.d}</time><div><p>${x.t}</p><p class="cite">${x.c}</p></div></li>`).join('');
+
+/* direct */
+const card=(d,hide)=>`<article class="dq ${d.flag}" id="q${d.n}">
+<header><span class="num">${d.n}</span><p class="q">${d.q}</p><span class="chip ${d.flag}">${LBL[d.flag]}</span></header>
+${hide?`<button class="reveal" data-n="${d.n}">Show answer</button>`:''}
+<div class="ans"${hide?' hidden':''}><p class="say">${d.a}</p>${d.keys?`<p class="keys">${d.keys.map(k=>`<span>${k}</span>`).join('')}</p>`:''}<p class="cite">Source: your affidavit ${d.cite}</p>
+${d.note?`<div class="note"><p>${d.note}</p></div>`:''}</div>
+<footer><button class="mk${S.marks[d.n]==='solid'?' on':''}" data-m="solid" data-n="${d.n}" aria-pressed="${S.marks[d.n]==='solid'}">Solid</button><button class="mk${S.marks[d.n]==='work'?' on':''}" data-m="work" data-n="${d.n}" aria-pressed="${S.marks[d.n]==='work'}">Needs work</button></footer></article>`;
+const count=()=>{const v=Object.values(S.marks);const s=v.filter(x=>x==='solid').length,w=v.filter(x=>x==='work').length;$('#dcount').textContent=`${s} solid · ${w} need work · ${D.length-s-w} not marked yet`};
+function rd(){
+  const q=$('#ds').value.trim().toLowerCase(),f=$('#df').value,hide=$('#dh').checked;
+  const list=D.filter(d=>(f==='all'||(f==='work'?S.marks[d.n]==='work':d.flag===f))&&(!q||strip(d.q+' '+d.a+' '+(d.note||'')).toLowerCase().includes(q)));
+  const secs=f==='all'&&!q;
+  $('#dl').innerHTML=list.length?list.map(d=>(secs&&d.s?`<h3 class="dsec">${d.s}</h3>`:'')+card(d,hide)).join(''):'<p class="mute">No questions match. Clear the search or change the filter.</p>';
+  count();
+}
+$('#dl').addEventListener('click',ev=>{
+  const r=ev.target.closest('.reveal');
+  if(r){const a=r.parentElement.querySelector('.ans');a.hidden=false;r.remove();return}
+  const m=ev.target.closest('.mk');
+  if(m){const n=m.dataset.n,v=m.dataset.m;S.marks[n]=S.marks[n]===v?undefined:v;if(!S.marks[n])delete S.marks[n];save();
+    m.parentElement.querySelectorAll('.mk').forEach(b=>{const on=S.marks[n]===b.dataset.m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});count();
+    if($('#df').value==='work'&&!S.marks[n])m.closest('.dq').remove()}
+});
+['#ds','#df','#dh'].forEach(s=>$(s).addEventListener(s==='#ds'?'input':'change',rd));
+$('#dx').innerHTML=X.map(x=>`<article class="dq fix"><header><span class="num">✕</span><p class="q">${x.q}</p><span class="chip fix">Leave out</span></header><p class="aff">${x.line}</p><p class="cite">Your affidavit ${x.cite}</p><div class="note"><p><b>Why:</b> ${x.why}</p><p class="fixl"><b>Instead:</b> ${x.alt}</p></div></article>`).join('');
+$('#dcopy').addEventListener('click',async()=>{
+  const txt='DIRECT EXAMINATION: MARLEY MISER\n'+D.map(d=>`${d.s?`\n[${d.s}]\n`:''}${d.n}. ${d.q}`).join('\n')+'\n\nLeave out of direct:\n'+X.map(x=>`x ${x.q} (${x.cite})`).join('\n');
+  const b=$('#dcopy');
+  try{await navigator.clipboard.writeText(txt);b.textContent='Copied';setTimeout(()=>b.textContent='Copy the questions',1800)}
+  catch(e){const t=$('#dcopyfb');t.value=txt;t.hidden=false;t.select();b.textContent='Select and copy below'}
+});
+
+/* cross */
+$('#themes').innerHTML=T.map(t=>`<details class="th"><summary><h3>${t.t}</h3><p>${t.src}</p></summary>${t.qs.map(x=>`<div class="cq"><p class="cqq">${x.q}</p><details class="ca"><summary>Show best answer</summary><p class="say">${x.a}</p>${x.tip?`<p class="tip">${x.tip}</p>`:''}</details></div>`).join('')}</details>`).join('');
+$('#rdt').innerHTML=RD.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+$('#wt').innerHTML=W.map(w=>`<tr>${w.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+/* quiz */
+let Q={cat:'all',order:[],i:0,score:0,missed:[],done:false,cur:null};
+function qstart(cat,subset){
+  const pool=subset||QZ.map((_,i)=>i).filter(i=>cat==='all'||QZ[i].c===cat);
+  Q={cat,order:shuffle(pool),i:0,score:0,missed:[],done:false,cur:null,retry:!!subset};
+  qrender();
+}
+function qrender(){
+  const box=$('#qz');
+  if(Q.i>=Q.order.length){
+    const n=Q.order.length,pct=Math.round(Q.score/n*100);
+    let best='';
+    if(Q.cat==='all'&&!Q.retry){if(!S.best||pct>S.best){S.best=pct;save()}best=`<p class="mute">Best full-quiz score in this browser: ${S.best}%</p>`}
+    box.innerHTML=`<div class="big">${Q.score}/${n}</div><p style="font-size:20px;font-weight:600">${pct}% ${pct>=90?'— ready for the stand.':pct>=70?'— close. Drill the misses.':'— keep studying the Direct and Cross tabs.'}</p>${best}
+    <div class="drow">${Q.missed.length?`<button class="pri" id="qretry">Retry the ${Q.missed.length} I missed</button>`:''}<button id="qagain">Start over</button></div>
+    ${Q.missed.length?`<h3 style="margin-top:28px">Review your misses</h3>${Q.missed.map(i=>`<div class="miss"><p style="font-weight:600;margin:0 0 4px">${QZ[i].q}</p><p style="margin:0 0 4px">Answer: <b>${QZ[i].o[0]}</b></p><p class="cite">${QZ[i].e} ${QZ[i].s}</p></div>`).join('')}`:''}`;
+    const r=$('#qretry');if(r)r.addEventListener('click',()=>qstart(Q.cat,Q.missed.slice()));
+    $('#qagain').addEventListener('click',()=>qstart(Q.cat));
+    return;
+  }
+  const idx=Q.order[Q.i],it=QZ[idx];
+  Q.cur={idx,opts:shuffle(it.o.map((t,k)=>({t,k}))),done:false};
+  const catName={facts:'Facts & dates',cross:'Cross & strategy',rules:'Rules & law'}[it.c];
+  box.innerHTML=`<div class="qmeta"><span>Question ${Q.i+1} of ${Q.order.length}</span><span>${catName} · Score ${Q.score}</span></div>
+  <div class="bar"><i style="width:${Q.i/Q.order.length*100}%"></i></div>
+  <p class="qprompt">${it.q}</p>
+  <div id="qopts">${Q.cur.opts.map((o,j)=>`<button class="opt" data-j="${j}">${o.t}</button>`).join('')}</div>
+  <div id="qfb" aria-live="polite"></div>`;
+}
+$('#qz').addEventListener('click',ev=>{
+  const b=ev.target.closest('.opt');
+  if(b&&Q.cur&&!Q.cur.done){
+    Q.cur.done=true;const it=QZ[Q.cur.idx],pick=Q.cur.opts[+b.dataset.j],ok=pick.k===0;
+    if(ok)Q.score++;else Q.missed.push(Q.cur.idx);
+    $('#qopts').querySelectorAll('.opt').forEach((x,j)=>{if(Q.cur.opts[j].k===0)x.classList.add('right');x.disabled=true});
+    if(!ok)b.classList.add('wrong');
+    $('#qfb').innerHTML=`<div class="fb"><b>${ok?'Correct.':'Not quite. Answer: '+it.o[0]}</b>${it.e?`<span>${it.e}</span> `:''}<span class="cite">Source: ${it.s}</span></div><button class="pri" id="qnext">${Q.i+1<Q.order.length?'Next question':'See my score'}</button>`;
+    $('#qnext').focus();return;
+  }
+  if(ev.target.id==='qnext'){Q.i++;qrender();$('#qz').scrollIntoView({block:'nearest'})}
+});
+$('#qcats').addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  $('#qcats').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  qstart(b.dataset.c);
+});
+const qc={all:QZ.length};QZ.forEach(x=>qc[x.c]=(qc[x.c]||0)+1);
+$('#qn').textContent=QZ.length;
+$('#qcats').querySelectorAll('button').forEach(b=>b.textContent+=` (${qc[b.dataset.c]})`);
+qstart('all');
+
+/* drill */
+const POOL={
+  direct:D.map(d=>({k:`Direct #${d.n}`,q:d.q,a:d.a,tip:d.flag!=='ok'?strip(d.note||''):''})),
+  cross:T.flatMap(t=>t.qs.map(x=>({k:`Cross · ${t.t}`,q:x.q,a:x.a,tip:x.tip||''})))
+};
+let R={src:'both',cur:null,got:0,shaky:0,last:-1};
+function dnext(){
+  const p=R.src==='both'?POOL.direct.concat(POOL.cross):POOL[R.src];
+  let j=Math.floor(Math.random()*p.length);if(p.length>1&&j===R.last)j=(j+1)%p.length;R.last=j;R.cur=p[j];
+  $('#dr').innerHTML=`<p class="dkick">${R.cur.k}</p><p class="dprompt">${R.cur.q}</p>
+  <div id="dra" hidden><p class="say">${R.cur.a}</p>${R.cur.tip?`<p class="tip">${R.cur.tip}</p>`:''}</div>
+  <div class="drow" id="drb"><button class="pri" id="drshow">Show answer</button><button id="drskip">Skip</button></div>
+  <p class="dstat">${R.got} got it · ${R.shaky} shaky this session</p>`;
+}
+$('#dr').addEventListener('click',ev=>{
+  const id=ev.target.id;
+  if(id==='drshow'){$('#dra').hidden=false;$('#drb').innerHTML='<button class="pri" id="drgot">Got it</button><button id="drshaky">Shaky</button>';$('#drgot').focus()}
+  else if(id==='drgot'){R.got++;dnext()}
+  else if(id==='drshaky'){R.shaky++;dnext()}
+  else if(id==='drskip'){dnext()}
+});
+$('#dsrc').addEventListener('change',e=>{R.src=e.target.value;dnext()});
+dnext();
+
+/* routing */
+const tabs=['overview','timeline','direct','cross','rules','quiz','drill'];
+function route(){
+  let h=location.hash.slice(1);if(!tabs.includes(h))h='overview';
+  document.querySelectorAll('[data-tab]').forEach(p=>p.hidden=p.dataset.tab!==h);
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));
+}
+window.addEventListener('hashchange',()=>{route();const n=$('nav.tabs');if(n.getBoundingClientRect().top<0)n.scrollIntoView()});
+rd();route();
+}
+</script>
+</body>
+</html>
